@@ -18,3 +18,10 @@
 @media (min-width: 600px) and (max-width: 989px) {
   .rb-product-row .rb-card__media .rb-media { aspect-ratio: 3 / 2 !important; }
 }
+
+/* Protocol buy box over the product photo ("The Rebellion Body Protocol"): from 990px the theme gives it
+   aspect-ratio 1920/930 plus min-height 30rem. Below ~1030px the min-height pushed it wider than its
+   container (to 991px) and the page scrolled sideways. Capping the width lets it grow taller instead. */
+@media (min-width: 990px) {
+  .rb-buybox--editorial { max-width: 100%; }
+}
