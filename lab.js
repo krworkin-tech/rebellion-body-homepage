@@ -188,12 +188,13 @@
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return set(1);
   set(0);
   const play = () => {
-    const t0 = performance.now(), D = 2600;
+    const t0 = performance.now(), D = 1800;
     const step = now => { const p = clamp((now - t0) / D); set(p); if (p < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   };
-  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { o.disconnect(); play(); } }, { threshold: .3 })
-    .observe(root.querySelector('.lab-r9__stage'));
+  // starts as soon as the section's top comes into view (client: "start as you scroll")
+  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { o.disconnect(); play(); } }, { rootMargin: '0px 0px -10% 0px', threshold: 0 })
+    .observe(root);
 })();
 
 /* ---------- Essentials card hover test: "cursor" mode, the label follows the pointer over the photo ---------- */
