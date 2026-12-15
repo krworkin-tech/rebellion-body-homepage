@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebellion Body homepage — Version C</title>
+<meta name="claude:search" content="Two design versions, A and B, of the Rebellion Body homepage: a supplement brand for women in their 40s and beyond. Scroll a full landing page with a photo hero, product cards with subscribe and one-time pricing, brand story, reviews, FAQ and footer, and flip between versions with the switcher at the bottom. Also called a landing page mockup or website redesign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="lp-interact.css">
+<link rel="stylesheet" href="landing-c.css">
+</head>
+<body class="v-c">
+
+<!-- ============ HEADER + HERO ============ -->
+<header class="hd">
+  <div class="hd__bar"><p>Free U.S. shipping over $75&ensp;·&ensp;60-Day Rebellion Guarantee</p></div>
+  <div class="hd__nav">
+    <div class="wrap hd__inner">
+      <a class="logo" href="#" aria-label="Rebellion Body home">
+        <span class="logo__icon" aria-hidden="true"></span>
+        <span class="logo__word">Rebellion Body</span>
+      </a>
+      <nav class="hd__right" aria-label="Main">
+        <ul class="hd__links">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Journal</a></li>
+        </ul>
+        <div class="hd__icons">
+          <a href="#" aria-label="Account" class="c-hide-sm"><img src="assets/lp/i-account.svg" alt="" width="24" height="24"></a>
+          <a href="#" aria-label="Search" class="c-hide-sm"><img src="assets/lp/i-search.svg" alt="" width="24" height="24"></a>
+          <a href="#" aria-label="Cart"><img src="assets/lp/i-cart.svg" alt="" width="24" height="24"></a>
+          <button class="c-burger" type="button" aria-expanded="false" aria-controls="c-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </div>
+    <nav class="c-menu" id="c-menu" aria-label="Mobile" hidden>
+      <ul class="wrap">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#coaching">Coaching</a></li>
+        <li><a href="#">Journal</a></li>
+        <li><a href="#">My Account</a></li>
+        <li><a href="#">Search</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero__media" aria-hidden="true">
+    <img src="assets/lp/hero.webp" alt="">
+  </div>
+  <div class="wrap hero__content">
+    <h1 class="hero__title">
+      <span class="hero__kicker">For Women Who Are </span>
+      <span class="hero__big">Far From<br>Finished.</span>
+    </h1>
+    <div class="hero__side">
+      <div class="hero__copy">
+        <div class="hero__rating">
+          <span class="stars stars--5" aria-hidden="true">
+            <img src="assets/lp/star-hero-terra.svg" alt=""><img src="assets/lp/star-hero-terra.svg" alt=""><img src="assets/lp/star-hero-terra.svg" alt=""><img src="assets/lp/star-hero-terra.svg" alt=""><img src="assets/lp/star-hero-terra-last.svg" alt="">
+          </span>
+          <span>350+ trusted customers</span>
+        </div>
+        <p class="hero__lead">Purposefully formulated supplements for women in their 40s and beyond, designed for your needs </p>
+      </div>
+      <a class="btn hero__btn" href="#shop">Explore the Products</a>
+    </div>
+  </div>
+</section>
+
+<section class="press" aria-label="Featured in">
+  <div class="wrap press__inner">
+    <p class="press__label">As seen in</p>
+    <div class="press__marquee">
+      <ul class="press__track">
+        <li><span class="press__logo" role="img" aria-label="Newsweek" style="--src:url(assets/lp/press/newsweek.png);--ar:800/119;--h:24px"></span></li><li><span class="press__logo" role="img" aria-label="Women's Health" style="--src:url(assets/lp/press/womens-health.png);--ar:626/133;--h:28px"></span></li><li><span class="press__logo" role="img" aria-label="New York Post" style="--src:url(assets/lp/press/new-york-post.png);--ar:558/92;--h:24px"></span></li><li><span class="press__logo" role="img" aria-label="CEO Weekly" style="--src:url(assets/lp/press/ceo-weekly.png);--ar:495/149;--h:36px"></span></li><li><span class="press__logo" role="img" aria-label="Daily Blast Live" style="--src:url(assets/lp/press/dbl.png);--ar:694/297;--h:44px"></span></li>
+        <!-- copies make the loop seamless; hidden from screen readers -->
+        <li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/newsweek.png);--ar:800/119;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/womens-health.png);--ar:626/133;--h:28px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/new-york-post.png);--ar:558/92;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/ceo-weekly.png);--ar:495/149;--h:36px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/dbl.png);--ar:694/297;--h:44px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/newsweek.png);--ar:800/119;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/womens-health.png);--ar:626/133;--h:28px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/new-york-post.png);--ar:558/92;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/ceo-weekly.png);--ar:495/149;--h:36px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/dbl.png);--ar:694/297;--h:44px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/newsweek.png);--ar:800/119;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/womens-health.png);--ar:626/133;--h:28px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/new-york-post.png);--ar:558/92;--h:24px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/ceo-weekly.png);--ar:495/149;--h:36px"></span></li><li aria-hidden="true"><span class="press__logo" style="--src:url(assets/lp/press/dbl.png);--ar:694/297;--h:44px"></span></li>
+      </ul>
+    </div>
+    <button class="c-pause" type="button" aria-label="Pause logo animation"></button>
+  </div>
+</section>
+
+<!-- ============ SHOP ============ -->
+<section class="shop wrap" id="shop">
+  <div class="shop__head">
+    <h2 class="h2 shop__title"><b>Strength, Recovery And Beauty</b> In Every Scoop </h2>
+    <a class="shop__all" href="#">SHOP ALL <img src="assets/lp/arrow.svg" alt="" width="24" height="24"></a>
+  </div>
+
+  <div class="shop__grid">
+    <!-- card 1 -->
+    <article class="pc">
+      <div class="pc__stage">
+        <img class="pc__sh1" src="assets/lp/shadow-1.svg" alt="">
+        <img class="pc__sh2" src="assets/lp/shadow-2.svg" alt="">
+        <div class="pc__pack pc__pack--1"><img src="assets/lp/pack-collagen.webp" alt="Daily Collagen+ pouch"></div>
+      </div>
+      <div class="pc__body">
+        <div class="pc__top">
+          <div class="pc__info">
+            <div class="pc__rate">
+              <span class="stars" aria-hidden="true"><img src="assets/lp/star-a.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-c.svg" alt=""></span>
+              <span class="pc__score">4.9</span>
+            </div>
+            <h3 class="pc__name">Daily Collagen+</h3>
+            <p class="pc__desc">Clinically studied VERISOL® for skin elasticity, plus collagen and colostrum for connective tissue.</p>
+          </div>
+          <hr class="pc__rule">
+          <div class="pc__flavor">
+            <span class="pc__flabel">Flavor:</span>
+            <span class="pc__fpick"><span class="pc__fname">chocolate</span><img src="assets/lp/swatch-3.svg" alt="" width="77" height="23"></span>
+          </div>
+        </div>
+        <div class="pc__opts">
+          <label class="opt"><input type="radio" name="p1"><span class="opt__l"><span class="opt__r"></span><span class="opt__t">Subscribe &amp; Save 15%</span></span><span class="opt__p">$XX.XX</span></label>
+          <label class="opt"><input type="radio" name="p1" checked><span class="opt__l"><span class="opt__r"></span><span class="opt__t">One-time</span></span><span class="opt__p">$XX.XX</span></label>
+        </div>
+        <button class="btn btn--cart" type="button">add to cart</button>
+      </div>
+    </article>
+
+    <!-- card 2 -->
+    <article class="pc">
+      <div class="pc__stage">
+        <img class="pc__sh1" src="assets/lp/shadow-1.svg" alt="">
+        <img class="pc__sh2" src="assets/lp/shadow-2.svg" alt="">
+        <div class="pc__pack pc__pack--2"><img src="assets/lp/pack-protein.webp" alt="Grass-Fed Beef Protein Isolate pouch"></div>
+      </div>
+      <div class="pc__body">
+        <div class="pc__top">
+          <div class="pc__info">
+            <div class="pc__rate">
+              <span class="stars" aria-hidden="true"><img src="assets/lp/star-a.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-c.svg" alt=""></span>
+              <span class="pc__score">4.9</span>
+            </div>
+            <h3 class="pc__name">Grass-Fed Beef Protein Isolate</h3>
+            <p class="pc__desc">22g of complete, dairy-free protein for muscle maintenance. Gentler than whey for many women.</p>
+          </div>
+          <hr class="pc__rule">
+          <div class="pc__flavor">
+            <span class="pc__flabel">Flavor:</span>
+            <span class="pc__fpick"><span class="pc__fname">Rich Cocoa</span><img src="assets/lp/swatch-2.svg" alt="" width="50" height="23"></span>
+          </div>
+        </div>
+        <div class="pc__opts">
+          <label class="opt"><input type="radio" name="p2" checked><span class="opt__l"><span class="opt__r"></span><span class="opt__t">Subscribe &amp; Save 15%</span></span><span class="opt__p">$XX.XX</span></label>
+          <label class="opt"><input type="radio" name="p2"><span class="opt__l"><span class="opt__r"></span><span class="opt__t">One-time</span></span><span class="opt__p">$XX.XX</span></label>
+        </div>
+        <button class="btn btn--cart" type="button">add to cart</button>
+      </div>
+    </article>
+
+    <!-- card 3 -->
+    <article class="pc">
+      <div class="pc__stage">
+        <img class="pc__sh1" src="assets/lp/shadow-1.svg" alt="">
+        <img class="pc__sh2" src="assets/lp/shadow-2.svg" alt="">
+        <div class="pc__pack pc__pack--3"><img src="assets/lp/pack-creatine.webp" alt="Creavitalis Pure Creatine pouch"></div>
+      </div>
+      <div class="pc__body">
+        <div class="pc__top">
+          <div class="pc__info">
+            <div class="pc__rate">
+              <span class="stars" aria-hidden="true"><img src="assets/lp/star-a.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-b.svg" alt=""><img src="assets/lp/star-c.svg" alt=""></span>
+              <span class="pc__score">4.9</span>
+            </div>
+            <h3 class="pc__name">Creavitalis® Pure Creatine</h3>
+            <p class="pc__desc">5g of micronized German creatine to support strength and performance. Mixes smoothly.</p>
+          </div>
+          <hr class="pc__rule">
+          <div class="pc__flavor">
+            <span class="pc__flabel">Flavor:</span>
+            <span class="pc__fpick"><span class="pc__fname">Unflavored</span><img src="assets/lp/swatch-1.svg" alt="" width="23" height="23"></span>
+          </div>
+        </div>
+        <div class="pc__opts">
+          <label class="opt"><input type="radio" name="p3" checked><span class="opt__l"><span class="opt__r"></span><span class="opt__t">Subscribe &amp; Save 15%</span></span><span class="opt__p">$XX.XX</span></label>
+          <label class="opt"><input type="radio" name="p3"><span class="opt__l"><span class="opt__r"></span><span class="opt__t">One-time</span></span><span class="opt__p">$XX.XX</span></label>
+        </div>
+        <button class="btn btn--cart" type="button">add to cart</button>
+      </div>
+    </article>
+  </div>
+  <!-- V3: subscribe merged into the shop section (was its own section) -->
+  <ul class="c-subline">
+    <li><img src="assets/lp/sub-discount.svg" alt="" width="28" height="28"><span><b>Subscribe &amp; save 15%</b> on every order</span></li>
+    <li><img src="assets/lp/sub-flexible.svg" alt="" width="28" height="28"><span>Change, pause or cancel anytime</span></li>
+    <li><img src="assets/lp/sub-guarantee.svg" alt="" width="28" height="28"><span>Backed by the 60-Day Rebellion Guarantee</span></li>
+  </ul>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why" id="about">
+  <div class="why__head wrap">
+    <h2 class="h2 why__title">Why We Create <b>Rebellion Body Supplements</b></h2>
+    <p class="why__sub">Women in Midlife Are Building Real Strength. It’s Time Our Supplements Reflected That.</p>
+  </div>
+  <div class="why__strip why__strip--loop">
+    <button class="c-pause c-pause--float" type="button" aria-label="Pause photo animation"></button>
+    <div class="why__row">
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-1.webp" alt="Woman in a green set training with dumbbells"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-2.webp" alt="Four women posing together in a gym"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-k246.webp" alt="Woman holding a Daily Collagen+ pouch in her kitchen"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-4.webp" alt="Woman holding a Rebellion Body creatine pouch"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-k384.webp" alt="Woman in a cap holding a creatine pouch outdoors"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-g62.webp" alt="Two women standing together in a boxing gym"></figure>
+      <figure class="why__ph why__ph--s why__ph--3"><img src="assets/lp/why-3.webp" alt="Woman resting on a gym floor beside a protein pouch"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-k360.webp" alt="Woman sitting in her kitchen holding a creatine pouch"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-salmon.webp" alt="Smiling woman in a coral top in the gym"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-5.webp" alt="Hands opening a box of creatine sachets"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-k348.webp" alt="Two women preparing citrus at a kitchen counter"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-6.webp" alt="Smiling woman with silver hair in the gym"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-k402.webp" alt="Woman holding a creatine pouch on a sunny balcony"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-curl.webp" alt="Woman doing dumbbell curls on a bench"></figure>
+      <figure class="why__ph why__ph--s"><img src="assets/lp/why-g207.webp" alt="Smiling woman with curly hair against a white wall"></figure>
+      <figure class="why__ph why__ph--t"><img src="assets/lp/why-duo.webp" alt="Two women training together in the gym"></figure>
+      <!-- second copy makes the loop seamless; hidden from screen readers -->
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-1.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-2.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-k246.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-4.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-k384.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-g62.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s why__ph--3"><img src="assets/lp/why-3.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-k360.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-salmon.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-5.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-k348.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-6.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-k402.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-curl.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--s"><img src="assets/lp/why-g207.webp" alt="" loading="lazy"></figure>
+      <figure aria-hidden="true" class="why__ph why__ph--t"><img src="assets/lp/why-duo.webp" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="why__quote">
+    <p>“Coaching thousands of women through my fitness business and app has shown me how incredible the body is at any age once you make yourself a priority.”</p>
+    <div class="why__sign">
+      <img src="assets/lp/signature.svg" alt="Denise Kirtley" width="324" height="35">
+      <span>Founder, Rebellion Body</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ V3: COACHING ============ -->
+<!-- Draft copy. [X] values are placeholders: get the real numbers from the owners. -->
+<section class="c-coach wrap" id="coaching" aria-labelledby="c-coach-title">
+  <div class="c-coach__media"><img src="assets/lp/ft-crew.webp" alt="Four Rebellion Body women standing together against a white wall" loading="lazy"></div>
+  <div class="c-coach__copy">
+    <p class="c-kicker">The coaching behind the formulas</p>
+    <h2 class="h2 c-coach__title" id="c-coach-title">Built by coaches, <b>not a marketing team.</b></h2>
+    <p class="c-coach__lead">Before there was a supplement, there was the coaching. Our team trains women through midlife in private coaching, group programs and the Rebellion Body Method app. These formulas come from what those women actually needed.</p>
+    <ul class="c-stats">
+      <li><b>Thousands</b><span>of women coached</span></li>
+      <li><b>[X] years</b><span>of coaching women 40+</span></li>
+      <li><b>3 ways</b><span>to train: private, group, app</span></li>
+    </ul>
+    <a class="c-link" href="https://rebellionbody.com/pages/group-coaching">Explore coaching <img src="assets/lp/arrow.svg" alt="" width="24" height="24"></a>
+  </div>
+</section>
+
+<!-- ============ STANDARDS + DAILY ROUTINE ============ -->
+<section class="std">
+  <div class="std__row">
+    <div class="std__left">
+      <h2 class="h2 std__title">We don't just make these supplements. <b>We Take Them.</b></h2>
+      <div class="std__photo" aria-hidden="true">
+        <span class="std__l1"><img src="assets/lp/take-a.webp" alt=""></span>
+        <span class="std__l2"><img src="assets/lp/take-b.webp" alt=""></span>
+        <img class="std__l3" src="assets/lp/why-5.webp" alt="">
+      </div>
+    </div>
+    <div class="std__grid">
+      <div class="std__pair">
+        <div class="sc sc--fixed"><img src="assets/lp/st-1.svg" alt="" width="42" height="42"><div class="sc__txt"><h3>Third-Party Tested</h3><p>Independently lab-tested for purity, potency, and safety, so you always know exactly what is in every scoop.</p></div></div>
+        <div class="sc"><img src="assets/lp/st-2.svg" alt="" width="42" height="42"><div class="sc__txt"><h3>Clinically Studied Doses</h3><p>Built with premium, branded ingredients at full research levels—including 5g of VERISOL® collagen and 5g of Creavitalis® creatine.</p></div></div>
+      </div>
+      <div class="std__pair">
+        <div class="sc sc--fixed"><img src="assets/lp/st-3.svg" alt="" width="42" height="42"><div class="sc__txt"><h3>Zero Fillers or Gums</h3><p>Clean, purposeful formulas made without maltodextrin, artificial thickeners, or bulking agents.</p></div></div>
+        <div class="sc sc--fixed"><img src="assets/lp/st-4.svg" alt="" width="42" height="42"><div class="sc__txt"><h3>Certified Manufacturing</h3><p>Manufactured in a cGMP-certified, FDA-registered facility in the USA.</p></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- V3: essentials reworked into a daily routine (how and when, not product descriptions). Draft copy. -->
+  <div class="c-routine wrap" aria-labelledby="c-routine-title">
+    <div class="c-routine__head">
+      <h2 class="h2 c-routine__title" id="c-routine-title"><span>Three Essentials.</span> <b>One Easy Daily Routine.</b></h2>
+      <p class="c-routine__sub">No complicated stack. Here&rsquo;s how the three fit into a normal day.</p>
+    </div>
+    <ol class="c-steps">
+      <li class="c-step">
+        <div class="c-step__img"><img src="assets/lp/ess-1.webp" alt="Woman holding a Daily Collagen+ pouch in her kitchen" loading="lazy"></div>
+        <p class="c-step__when"><span>01</span>Morning</p>
+        <h3 class="c-step__name">Daily Collagen+</h3>
+        <p class="c-step__how">Stir a scoop into your coffee, a smoothie or your oats.</p>
+      </li>
+      <li class="c-step">
+        <div class="c-step__img"><img src="assets/lp/ess-2.webp" alt="Beef protein pouch on a kitchen counter next to pancakes" loading="lazy"></div>
+        <p class="c-step__when"><span>02</span>Around your workout</p>
+        <h3 class="c-step__name">Beef Protein</h3>
+        <p class="c-step__how">Shake it after training, or blend it into breakfast to hit your protein for the day.</p>
+      </li>
+      <li class="c-step">
+        <div class="c-step__img"><img src="assets/lp/ess-3.webp" alt="Woman holding a creatine pouch in a boxing gym" loading="lazy"></div>
+        <p class="c-step__when"><span>03</span>Any time</p>
+        <h3 class="c-step__name">Creatine</h3>
+        <p class="c-step__how">5g a day, every day. Taking it consistently matters more than timing.</p>
+      </li>
+    </ol>
+    <a class="btn c-routine__btn" href="#shop">Shop the routine</a>
+  </div>
+</section>
+
+<!-- ============ V3: REAL RESULTS ============ -->
+<!-- SAMPLE STORY: written to judge the layout. Replace with a real customer (photo, name, age, her words) before launch. -->
+<section class="c-story wrap" aria-labelledby="c-story-title">
+  <div class="c-story__media"><img src="assets/lp/rev-3.webp" alt="" loading="lazy"><span class="c-ph c-ph--on-photo">Sample photo</span></div>
+  <div class="c-story__copy">
+    <p class="c-kicker">Real results <span class="c-ph">Sample story: replace before launch</span></p>
+    <h2 class="h2 c-story__title" id="c-story-title">Started lifting at 49. <b>Stronger at 52.</b></h2>
+    <blockquote class="c-story__quote">&ldquo;I used to think strength training was for younger women. Three years in, I carry my own groceries up the stairs without thinking about it, and my mornings start with a scoop of collagen in my coffee.&rdquo;</blockquote>
+    <p class="c-story__who">Sarah M., age 52</p>
+    <ul class="c-story__facts">
+      <li><b>3 years</b><span>strength training</span></li>
+      <li><b>All three</b><span>essentials, daily</span></li>
+      <li><b>3x a week</b><span>at the gym</span></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ============ REVIEWS ============ -->
+<section class="rev wrap">
+  <div class="rev__head">
+    <h2 class="h2 rev__title"><b>Loved and Trusted</b> by Our Rebels</h2>
+    <div class="rev__score">
+      <span>4.9</span>
+      <span class="stars stars--5" aria-hidden="true"><img src="assets/lp/star-rev.svg" alt=""><img src="assets/lp/star-rev.svg" alt=""><img src="assets/lp/star-rev.svg" alt=""><img src="assets/lp/star-rev.svg" alt=""><img src="assets/lp/star-rev-last.svg" alt=""></span>
+      <span>VERIFIED REVIEWS</span>
+    </div>
+  </div>
+  <div class="rev__row">
+    <figure class="rc">
+      <span class="rc__ph rc__ph--1"><img src="assets/lp/rev-1.webp" alt="Lauren C., selfie outdoors"></span>
+      <span class="rc__fade"></span>
+      <figcaption class="rc__cap"><span class="rc__who"><span>LAUREN c.</span><span>AGE 49</span></span><span class="rc__q rc__q--fixed">I love how easily this fits into my morning routine. Just something I do for myself every day.</span></figcaption>
+    </figure>
+    <figure class="rc">
+      <span class="rc__ph rc__ph--2"><img src="assets/lp/rev-2.webp" alt="Lauren S., gym mirror selfie"></span>
+      <span class="rc__fade"></span>
+      <figcaption class="rc__cap"><span class="rc__who"><span>LAUREN S.</span><span>AGE 52</span></span><span class="rc__q rc__q--fixed rc__q--268">I’ve tried so many supplements over the years. I really appreciate how simple Rebellion Body makes it.</span></figcaption>
+    </figure>
+    <figure class="rc">
+      <span class="rc__ph rc__ph--3"><img src="assets/lp/rev-3.webp" alt="Sarah M. on the beach"></span>
+      <span class="rc__fade"></span>
+      <figcaption class="rc__cap"><span class="rc__who"><span>SARAH M.</span><span>AGE 50</span></span><span class="rc__q">Finally, a brand that understands what women need at this stage of life.</span></figcaption>
+    </figure>
+    <figure class="rc">
+      <span class="rc__ph rc__ph--4"><img src="assets/lp/rev-4.webp" alt="Jennifer A., portrait"></span>
+      <span class="rc__fade"></span>
+      <figcaption class="rc__cap"><span class="rc__who"><span>JENNIFER A.</span><span>AGE 50</span></span><span class="rc__q rc__q--fixed">Taking care of myself used to feel like another thing on my to-do list. Now it feels like a little daily ritual.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ V3: GUARANTEE ============ -->
+<!-- Draft copy: check the wording against the real refund policy. -->
+<section class="c-guar" aria-labelledby="c-guar-title">
+  <div class="wrap c-guar__inner">
+    <div class="c-guar__seal" aria-hidden="true"><img src="assets/lp/sub-guarantee.svg" alt=""><span>60<small>days</small></span></div>
+    <div class="c-guar__copy">
+      <h2 class="h2 c-guar__title" id="c-guar-title">Try it for 60 days. <b>No pressure.</b></h2>
+      <p>Every order is backed by the 60-Day Rebellion Guarantee. Give your routine a real chance. If it isn&rsquo;t right for you, reach out within 60 days and we&rsquo;ll make it right.</p>
+    </div>
+    <div class="c-guar__actions">
+      <a class="btn" href="#shop">Start your routine</a>
+      <a class="c-link" href="#">Read the refund policy</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<!-- FAQ answers (data-a) are draft copy: replace with approved wording. -->
+<section class="faq">
+  <h2 class="h2 faq__title">Frequently Asked <b>Questions</b></h2>
+  <div class="faq__list">
+    <div class="faq__item" data-a="Yes. They’re made to be taken together as one daily system: collagen to start your day, protein around your day, and creatine whenever suits your schedule. Check each label for serving sizes."><div class="faq__q"><p>Can I take all three products on the same day?</p><span class="faq__gap"></span><span class="faq__plus">+</span></div><img class="faq__line" src="assets/lp/faq-line.svg" alt=""></div>
+    <div class="faq__item" data-a="Our protein is a dairy-free beef protein isolate, which many women find gentler than whey. If you have a sensitive stomach, start with a half serving for the first week."><div class="faq__q"><p>Will this upset my stomach like other protein powders?</p><span class="faq__gap"></span><span class="faq__plus">+</span></div><img class="faq__line" src="assets/lp/faq-line.svg" alt=""></div>
+    <div class="faq__item" data-a="Creatine doesn’t add fat. Some people notice a small amount of water held in the muscles at first. At 5g a day, it supports strength rather than size."><div class="faq__q" style="height:32px"><p>Will creatine make me gain weight or look bulky?</p><span class="faq__gap"></span><span class="faq__plus">+</span></div><img class="faq__line" src="assets/lp/faq-line.svg" alt=""></div>
+    <div class="faq__item" data-a="No. Collagen and protein support your body every day. Creatine does its best work alongside regular movement or strength training."><div class="faq__q" style="height:32px"><p style="width:645px">Do I need to work out to benefit from these supplements?</p><span class="faq__gap"></span><span class="faq__plus">+</span></div><img class="faq__line" src="assets/lp/faq-line.svg" alt=""></div>
+    <div class="faq__item" data-a="Every body is different. Most women give it 8 to 12 weeks of daily use. Consistency matters more than timing."><div class="faq__q" style="height:32px"><p>How long before I notice results?</p><span class="faq__gap"></span><span class="faq__plus">+</span></div><img class="faq__line" src="assets/lp/faq-line.svg" alt=""></div>
+  </div>
+</section>
+<!-- V3: sticky shop bar, shown between the hero and the footer while the products are off screen -->
+<div class="c-sticky" role="region" aria-label="Shop shortcut">
+  <div class="wrap c-sticky__inner">
+    <div class="c-sticky__packs" aria-hidden="true">
+      <img src="assets/lp/pack-collagen.webp" alt=""><img src="assets/lp/pack-protein.webp" alt=""><img src="assets/lp/pack-creatine.webp" alt="">
+    </div>
+    <p class="c-sticky__txt"><b>The daily essentials for women 40+</b><span>Subscribe &amp; save 15%</span></p>
+    <a class="btn c-sticky__btn" href="#shop">Shop now</a>
+  </div>
+</div>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="ft__inner">
+    <div class="ft__top">
+      <div class="ft__brand">
+        <div class="ft__brandtxt">
+          <div class="ft__brandhead">
+            <a class="ft__logo" href="#" aria-label="Rebellion Body home"><span class="ft__icon" aria-hidden="true"></span><span>REBELLION BODY</span></a>
+            <p class="ft__tag">Your Daily <b>Dose Of Strength.</b></p>
+          </div>
+          <p class="ft__note">Get strength tips, routines, and early access to products.</p>
+        </div>
+        <form class="ft__form" onsubmit="return false">
+          <label class="sr" for="ft-email">Email address</label>
+          <input id="ft-email" type="email" placeholder="you@example.com" autocomplete="email">
+          <button type="submit">Join US</button>
+        </form>
+      </div>
+      <div class="ft__cols">
+        <div class="ft__pair">
+          <div class="ft__col"><h3>Explore</h3><ul><li><a href="#">Shop</a></li><li><a href="#">About Us</a></li><li class="nw"><a href="#">Journal</a></li><li><a href="#">My Account</a></li></ul></div>
+          <div class="ft__col"><h3>Policies</h3><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Refund Policy</a></li><li><a href="#">Shipping Policy</a></li></ul></div>
+        </div>
+        <div class="ft__ship">
+          <h3>Fast Shipping</h3>
+          <ul>
+            <li><img src="assets/lp/bullet.svg" alt="" width="6" height="6">Free U.S. shipping on orders over $75</li>
+            <li><img src="assets/lp/bullet.svg" alt="" width="6" height="6">Tracked U.S. courier delivery</li>
+            <li><img src="assets/lp/bullet.svg" alt="" width="6" height="6">Standard &amp; express delivery options  </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="ft__bottom">
+      <img class="ft__word" src="assets/lp/wordmark.svg" alt="" width="1299" height="197">
+      <div class="ft__bar">
+        <div class="ft__soc">
+          <a href="#" aria-label="Instagram"><img src="assets/lp/s-instagram.svg" alt=""></a>
+          <a href="#" aria-label="TikTok"><img src="assets/lp/s-tiktok.svg" alt=""></a>
+          <a href="#" aria-label="Facebook"><img src="assets/lp/s-facebook.svg" alt=""></a>
+          <a href="#" aria-label="YouTube"><img src="assets/lp/s-youtube.svg" alt=""></a>
+        </div>
+        <p class="ft__fda">*These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+        <span class="ft__spacer"></span>
+        <p class="ft__copy">© 2026 Rebellion Body</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="lp.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+/* Rebellion Body landing — interactions layer (shared by every version).
+   Only motion and states live here: layout, colours and type stay in landing.css. */
+
+:root{--ease-out:cubic-bezier(.22,1,.36,1)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+
+/* Hover language: calm. Colour shifts on controls, a slow 3% zoom on photos.
+   Nothing lifts, tilts, bounces or spins. */
+:root{--zoom:1.03;--zoom-t:1.2s}
+
+/* ---------- buttons & links ---------- */
+.btn,.ft__form button{transition:background-color .25s ease}
+.hd__links a{position:relative}
+.hd__links a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease-out)}
+.hd__links a:hover::after,.hd__links a[aria-current]::after{transform:scaleX(1)}
+.hd__icons a{position:relative;display:block;transition:opacity .2s ease}
+.hd__icons a:hover{opacity:.7}
+/* Shop all: colour stays terra-cota (the arrow is an image), only the arrow slides */
+.shop__all img{transition:transform .3s var(--ease-out)}
+.shop__all:hover img{transform:translateX(4px)}
+
+/* ---------- sticky header ---------- */
+.hd{position:sticky;top:-40px;z-index:50;transition:transform .35s var(--ease-out)}
+.hd.is-hidden{transform:translateY(-100%)}
+.hd__count{position:absolute;right:-7px;top:-6px;min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:var(--terra-cota);color:#fff;font:700 10px/16px var(--manrope);text-align:center;opacity:0;transition:opacity .3s ease}
+.hd__count.is-on{opacity:1}
+
+/* ---------- hero ---------- */
+.hero__media img{transform:scale(1.04);transition:transform 1.6s var(--ease-out);will-change:transform}
+.is-loaded .hero__media img{transform:scale(1) translateY(var(--px,0))}
+.is-loaded.is-scrolling .hero__media img{transition:none}
+
+/* ---------- product cards ---------- */
+.pc__pack{transition:transform var(--zoom-t) var(--ease-out)}
+.pc:hover .pc__pack{transform:scale(var(--zoom))}
+.opt:hover{border-color:var(--apricot)}
+.btn--cart.is-added{background:var(--terra-cota)}
+
+/* ---------- photo zoom (why, standards, essentials, reviews) ---------- */
+.std__photo img,.ec__img img,.rc__ph img{transition:transform var(--zoom-t) var(--ease-out)}
+.std__photo:hover img,.ec:hover .ec__img img,.rc:hover .rc__ph img{transform:scale(var(--zoom))}
+
+/* ---------- why: continuous strip (version A) ---------- */
+.why__strip--loop{justify-content:flex-start;overflow:hidden}
+.why__strip--loop .why__row{width:max-content;gap:0;animation:why-loop 110s linear infinite}
+.why__strip--loop .why__ph{margin-right:24px}
+.why__strip--loop:hover .why__row,.why__strip--loop:focus-within .why__row{animation-play-state:paused}
+@keyframes why-loop{to{transform:translateX(-50%)}}
+
+/* ---------- faq accordion ---------- */
+.faq__q{cursor:pointer;width:100%;padding:0;border:0;background:none;text-align:left}
+.faq__q p{transition:color .2s ease}
+.faq__q:hover p{color:var(--mauve-plum)}
+.faq__plus{transition:transform .35s var(--ease-out)}
+.faq__item.is-open .faq__plus{transform:rotate(45deg)}
+.faq__a{display:grid;grid-template-rows:0fr;margin-top:-16px;transition:grid-template-rows .4s var(--ease-out)}
+.faq__a>div{overflow:hidden}
+.faq__a p{padding:12px 48px 4px 0;font-family:var(--manrope);font-size:18px;line-height:1.5;color:var(--mauve-plum);opacity:.85}
+.faq__item.is-open .faq__a{grid-template-rows:1fr}
+
+/* ---------- footer ---------- */
+.ft__form{transition:border-color .2s ease}
+.ft__form.is-error{border-color:#b3261e}
+.ft__brand{position:relative}
+.ft__msg{position:absolute;left:0;top:calc(100% + 8px);font-family:var(--manrope);font-size:14px;line-height:1.5}
+.ft__msg.is-error{color:#b3261e}
+
+/* ---------- scroll reveal ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out);transition-delay:var(--d,0s)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+
+/* ---------- version switcher ---------- */
+.vsw{position:fixed;left:50%;bottom:20px;z-index:100;display:flex;align-items:center;gap:4px;padding:4px;border-radius:999px;background:rgba(42,17,25,.88);box-shadow:0 12px 32px -12px rgba(0,0,0,.5);transform:translateX(-50%);backdrop-filter:blur(8px);font-family:var(--manrope)}
+.vsw span{padding:0 12px;font-size:12px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:rgba(248,245,235,.6)}
+.vsw a{min-width:40px;height:32px;padding:0 16px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--cream);transition:background-color .2s ease}
+.vsw a:hover{background:rgba(248,245,235,.12)}
+.vsw a[aria-current]{background:var(--cream);color:var(--deep-plum)}
+@media print{.vsw{display:none}}
+
+/* Subscribe badge: ring text turns slowly, logo stays still */
+.badge__text{animation:badge-turn 20s linear infinite}
+@keyframes badge-turn{to{transform:rotate(360deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-reveal]{opacity:1;transform:none}
+  .hero__media img{transform:none!important}
+  .why__strip--loop{overflow-x:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  .press__marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+}

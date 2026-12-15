@@ -1,0 +1,7 @@
+# temporary before/after copies made while editing
+_orig-*
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
