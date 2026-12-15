@@ -57,3 +57,16 @@
   .rb-v2-seal { top: clamp(1.25rem, 2.5vw, 2rem); right: clamp(1.25rem, 2.5vw, 2rem); width: 7.25rem; height: 7.25rem; }
   .rb-v2-seal .rb-guarantee__days { font-size: 2.2rem; }
 }
+
+/* Protocol box photo below desktop: bigger, pouches in the middle (client, 15 Dec, "like v1"). The source
+   (1920x930) has the pouch group centred at ~68% across, so the theme's 16:10 crop left it small and off to
+   the right. Phones: a square photo cropped at 84% centres the group (about 1.6x bigger). 600-989px: 4:3
+   cropped at 100% centres it. The theme sets these with !important in the page, hence the doubled class. */
+@media (max-width: 989px) {
+  .rb-buybox.rb-buybox--editorial .rb-buybox__fill .rb-media { aspect-ratio: 4 / 3 !important; }
+  .rb-buybox.rb-buybox--editorial .rb-buybox__fill .rb-media img { object-position: 100% 50% !important; }
+}
+@media (max-width: 599px) {
+  .rb-buybox.rb-buybox--editorial .rb-buybox__fill .rb-media { aspect-ratio: 1 / 1 !important; }
+  .rb-buybox.rb-buybox--editorial .rb-buybox__fill .rb-media img { object-position: 84% 50% !important; }
+}
