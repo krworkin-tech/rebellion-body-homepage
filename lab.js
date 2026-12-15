@@ -3,8 +3,10 @@
 (() => {
   const section = document.querySelector('.lab-std');
   const panel = document.querySelector('.lab-panel');
-  if (!section || !panel) return;
-  const params = new URLSearchParams(location.search);
+  if (!section) return;
+  // published page: <html data-final="std=8&ess=0&hov=cta"> fixes the picks and keeps the address clean
+  const fixed = document.documentElement.dataset.final;
+  const params = new URLSearchParams(fixed ?? location.search);
   const state = { std: params.get('std') || '0', ess: params.get('ess') || '0', hov: params.get('hov') || 'cta', sub: 'top' };
 
   const apply = (group, i, keepView) => {
@@ -17,9 +19,10 @@
       v.hidden = v.dataset.i !== state[group];
       if (!v.hidden) v.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('is-in'));
     });
-    panel.querySelectorAll(`[data-group="${group}"] button`).forEach(b =>
+    panel?.querySelectorAll(`[data-group="${group}"] button`).forEach(b =>
       b.setAttribute('aria-pressed', String(b.dataset.i === state[group])));
     if (anchor !== null) window.scrollBy({ top: section.getBoundingClientRect().top - anchor, behavior: 'instant' });
+    if (fixed !== undefined) return;
     const url = new URL(location.href);
     url.searchParams.set('std', state.std);
     url.searchParams.set('ess', state.ess);
@@ -31,6 +34,7 @@
   apply('ess', state.ess, false);
   apply('hov', state.hov, false);
   apply('sub', state.sub, false);
+  if (!panel) return;
 
   panel.addEventListener('click', e => {
     const b = e.target.closest('.lab-panel__row button');
@@ -211,6 +215,7 @@
 /* ---------- review mode: ?ui=off hides the lab panel + version switcher; H toggles it ---------- */
 (() => {
   const root = document.documentElement;
+  if ('final' in root.dataset) return;   // published page: no panel, no H toggle
   const set = off => {
     if (off) root.dataset.ui = 'off'; else delete root.dataset.ui;
     const url = new URL(location.href);

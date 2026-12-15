@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-final="std=8&amp;ess=0&amp;hov=cta" data-ui="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rebellion Body homepage — A and B</title>
-<meta name="claude:search" content="Two design versions, A and B, of the Rebellion Body homepage: a supplement brand for women in their 40s and beyond. Scroll a full landing page with a photo hero, product cards with subscribe and one-time pricing, brand story, reviews, FAQ and footer, and flip between versions with the switcher at the bottom. Also called a landing page mockup or website redesign.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Rebellion Body</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="landing.css">
 <link rel="stylesheet" href="lp-interact.css">
 <link rel="stylesheet" href="landing-a.css">
+<link rel="stylesheet" href="landing-lab.css?v=20261216o">
 </head>
-<body class="v-a">
+<body class="v-a v-lab">
 
 <!-- ============ HEADER + HERO ============ -->
 <header class="hd">
@@ -33,9 +34,21 @@
           <a href="#" aria-label="Account"><img src="assets/lp/i-account.svg" alt="" width="24" height="24"></a>
           <a href="#" aria-label="Search"><img src="assets/lp/i-search.svg" alt="" width="24" height="24"></a>
           <a href="#" aria-label="Cart"><img src="assets/lp/i-cart.svg" alt="" width="24" height="24"></a>
+          <button type="button" class="hd__burger" aria-label="Open menu" aria-expanded="false" aria-controls="hd-menu"><span></span><span></span><span></span></button>
         </div>
       </nav>
     </div>
+  </div>
+  <div class="hd__menu" id="hd-menu" hidden>
+    <nav aria-label="Mobile">
+      <ul class="hd__mlinks">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#">Journal</a></li>
+        <li><a href="#">Account</a></li>
+      </ul>
+      <a class="btn hd__mbtn" href="#shop">Shop All</a>
+    </nav>
   </div>
 </header>
 
@@ -233,29 +246,60 @@
   </div>
 </section>
 
-<!-- ============ STANDARDS + ESSENTIALS ============ -->
-<section class="std">
-  <div class="std__row">
-    <div class="std__left">
-      <h2 class="h2 std__title">We don't just make these supplements. <b>We Take Them.</b></h2>
-      <div class="std__photo" aria-hidden="true">
-        <span class="std__l1"><img src="assets/lp/take-a.webp" alt=""></span>
-        <span class="std__l2"><img src="assets/lp/take-b.webp" alt=""></span>
-        <img class="std__l3" src="assets/lp/why-5.webp" alt="">
-      </div>
-    </div>
-    <div class="std__grid">
-      <div class="std__pair">
-        <div class="sc sc--fixed"><img src="assets/lp/std-tested.svg" alt="" width="32" height="32"><div class="sc__txt"><h3>Third-Party Tested</h3><p>Independently lab-tested for purity, potency, and safety, so you always know exactly what is in every scoop.</p></div></div>
-        <div class="sc"><img src="assets/lp/std-doses.svg" alt="" width="32" height="32"><div class="sc__txt"><h3>Clinically Studied Doses</h3><p>Built with premium, branded ingredients at full research levels—including 5g of VERISOL® collagen and 5g of Creavitalis® creatine.</p></div></div>
-      </div>
-      <div class="std__pair">
-        <div class="sc sc--fixed"><img src="assets/lp/std-clean.svg" alt="" width="32" height="32"><div class="sc__txt"><h3>Zero Fillers or Gums</h3><p>Clean, purposeful formulas made without maltodextrin, artificial thickeners, or bulking agents.</p></div></div>
-        <div class="sc sc--fixed"><img src="assets/lp/std-made.svg" alt="" width="32" height="32"><div class="sc__txt"><h3>Certified Manufacturing</h3><p>Manufactured in a cGMP-certified, FDA-registered facility in the USA.</p></div></div>
+<!-- ============ STANDARDS + ESSENTIALS (LAB) ============ -->
+<section class="std lab-std">
+<!-- LAB: every variation is in the page; the panel bottom-left (or ?std=N&ess=N) picks which one shows -->
+<div class="lab-v" data-v="std" data-i="8">
+  <div class="lab-r9 lab-bleed" data-reveal-me>
+    <div class="lab-r9__pin">
+      <div class="wrap lab-r9__in">
+        <div class="lab-r9__head">
+          <h2 class="lab-r9__title">Nothing we wouldn’t take <b>ourselves.</b></h2>
+          <p class="lab-r9__sub">Four things we insisted on before it carried our name.</p>
+        </div>
+        <div class="lab-r9__stage">
+          <div class="lab-r9__pack">
+            <div class="lab-r9__rings" aria-hidden="true"><span class="lab-r9__glow"></span><div class="lab-r9__orbit"><span class="lab-r9__o lab-r9__o--3"><i></i></span><span class="lab-r9__o lab-r9__o--2"><i></i></span><span class="lab-r9__o lab-r9__o--1"><i></i></span><span class="lab-r9__wave"></span><span class="lab-r9__wave"></span><span class="lab-r9__wave"></span><span class="lab-r9__wave"></span></div></div>
+            <span class="lab-r9__shadow" aria-hidden="true"></span>
+            <div class="lab-r9__float">
+              <div class="lab-r9__tilt">
+                <img class="lab-r9__img" src="assets/lp/pack-protein-hd.webp" width="484" height="577" alt="Rebellion Body Grass-Fed Beef Protein Isolate pouch, chocolate flavour">
+                <span class="lab-r9__sheen" aria-hidden="true"></span>
+              </div>
+          <div class="lab-r8__pin lab-r8__pin--l lab-r8__pin--up" data-k="1"><svg class="lab-r9__ln" viewBox="-164 -46 328 92" aria-hidden="true"><path pathLength="1" d="M-8 0H-64L-136 -40"/><circle cx="-136" cy="-40" r="2.5"/></svg>
+            <span class="lab-r8__dot" aria-hidden="true"><b>1</b></span>
+            <span class="lab-r8__hl" aria-hidden="true"></span><span class="lab-r8__dl" aria-hidden="true"></span>
+            <div class="lab-r8__txt"><h3 class="lab-r8__h">Grass-Fed Beef Isolate</h3><p class="lab-r8__p">Clean grass-fed beef protein, gentler on digestion than whey.</p></div>
+          </div>
+          <div class="lab-r8__pin lab-r8__pin--l lab-r8__pin--down" data-k="2"><svg class="lab-r9__ln" viewBox="-164 -46 328 92" aria-hidden="true"><path pathLength="1" d="M-8 0H-64L-136 40"/><circle cx="-136" cy="40" r="2.5"/></svg>
+            <span class="lab-r8__dot" aria-hidden="true"><b>2</b></span>
+            <span class="lab-r8__hl" aria-hidden="true"></span><span class="lab-r8__dl" aria-hidden="true"></span>
+            <div class="lab-r8__txt"><h3 class="lab-r8__h">22g Complete Protein</h3><p class="lab-r8__p">A full scoop of dairy-free protein to support lean muscle.</p></div>
+          </div>
+          <div class="lab-r8__pin lab-r8__pin--r lab-r8__pin--up" data-k="3"><svg class="lab-r9__ln" viewBox="-164 -46 328 92" aria-hidden="true"><path pathLength="1" d="M8 0H64L136 -40"/><circle cx="136" cy="-40" r="2.5"/></svg>
+            <span class="lab-r8__dot" aria-hidden="true"><b>3</b></span>
+            <span class="lab-r8__hl" aria-hidden="true"></span><span class="lab-r8__dl" aria-hidden="true"></span>
+            <div class="lab-r8__txt"><h3 class="lab-r8__h">Third-Party Tested</h3><p class="lab-r8__p">Independently lab-tested for purity, potency and safety.</p></div>
+          </div>
+          <div class="lab-r8__pin lab-r8__pin--r lab-r8__pin--down" data-k="4"><svg class="lab-r9__ln" viewBox="-164 -46 328 92" aria-hidden="true"><path pathLength="1" d="M8 0H64L136 40"/><circle cx="136" cy="40" r="2.5"/></svg>
+            <span class="lab-r8__dot" aria-hidden="true"><b>4</b></span>
+            <span class="lab-r8__hl" aria-hidden="true"></span><span class="lab-r8__dl" aria-hidden="true"></span>
+            <div class="lab-r8__txt"><h3 class="lab-r8__h">Astragin&#174; + L&#8209;Glutamine</h3><p class="lab-r8__p">Added for better absorption and faster recovery.</p></div>
+          </div>
+            </div>
+          </div>
+        </div>
+        <ol class="lab-r8__list">
+        <li data-k="1"><span class="lab-r8__n" aria-hidden="true">1</span><div><h3 class="lab-r8__h">Grass-Fed Beef Isolate</h3><p class="lab-r8__p">Clean grass-fed beef protein, gentler on digestion than whey.</p></div></li>
+        <li data-k="2"><span class="lab-r8__n" aria-hidden="true">2</span><div><h3 class="lab-r8__h">22g Complete Protein</h3><p class="lab-r8__p">A full scoop of dairy-free protein to support lean muscle.</p></div></li>
+        <li data-k="3"><span class="lab-r8__n" aria-hidden="true">3</span><div><h3 class="lab-r8__h">Third-Party Tested</h3><p class="lab-r8__p">Independently lab-tested for purity, potency and safety.</p></div></li>
+        <li data-k="4"><span class="lab-r8__n" aria-hidden="true">4</span><div><h3 class="lab-r8__h">Astragin&#174; + L&#8209;Glutamine</h3><p class="lab-r8__p">Added for better absorption and faster recovery.</p></div></li>
+      </ol>
       </div>
     </div>
   </div>
-
+</div>
+<div class="lab-v" data-v="ess" data-i="0">
   <div class="ess wrap">
     <h2 class="h2 ess__title"><span>Three Essential Supplements.</span><b>One Daily System.</b></h2>
     <div class="ess__row">
@@ -266,7 +310,7 @@
             <div class="ec__names"><span class="ec__when">Start Your Day:</span><h3 class="ec__name">Daily Collagen+</h3></div>
             <p class="ec__desc">Clinically studied VERISOL® to support skin elasticity, plus multi-source collagen and colostrum for connective tissue support.</p>
           </div>
-          <div class="ec__img ec__img--1"><img src="assets/lp/ess-1.webp" alt="Woman holding a Daily Collagen+ pouch in her kitchen"></div>
+          <div class="ec__img ec__img--1"><a class="ec__cta" href="#shop"><span class="btn ec__pill">Shop Collagen</span></a><img src="assets/lp/ess-1.webp" alt="Woman holding a Daily Collagen+ pouch in her kitchen"></div>
         </div>
       </article>
       <article class="ec ec--2">
@@ -276,7 +320,7 @@
             <div class="ec__names"><span class="ec__when">Around Your Day:</span><h3 class="ec__name">Beef Protein</h3></div>
             <p class="ec__desc">22g of complete, dairy-free protein to support muscle maintenance. Gentler on digestion than whey for many women.</p>
           </div>
-          <div class="ec__img ec__img--2"><img src="assets/lp/ess-2.webp" alt="Beef protein pouch on a kitchen counter next to pancakes"></div>
+          <div class="ec__img ec__img--2"><a class="ec__cta" href="#shop"><span class="btn ec__pill">Shop Beef Protein</span></a><img src="assets/lp/ess-2.webp" alt="Beef protein pouch on a kitchen counter next to pancakes"></div>
         </div>
       </article>
       <article class="ec ec--3">
@@ -286,11 +330,12 @@
             <div class="ec__names"><span class="ec__when">On Your Schedule:</span><h3 class="ec__name">Creatine</h3></div>
             <p class="ec__desc">5g of premium German creatine to support strength and exercise performance. Micronized for smoother mixing.</p>
           </div>
-          <div class="ec__img ec__img--3"><img src="assets/lp/ess-3.webp" alt="Woman holding a creatine pouch in a boxing gym"></div>
+          <div class="ec__img ec__img--3"><a class="ec__cta" href="#shop"><span class="btn ec__pill">Shop Creatine</span></a><img src="assets/lp/ess-3.webp" alt="Woman holding a creatine pouch in a boxing gym"></div>
         </div>
       </article>
     </div>
   </div>
+</div>
 </section>
 
 <!-- ============ SUBSCRIBE (card on photo; was B's style) ============ -->
@@ -306,13 +351,15 @@
   <div class="wrap b-sub__inner">
     <div class="b-sub__card" data-reveal-me>
       <h2 class="h2 sub__title"><b>Subscribe And Save</b> On Your Wellness Routine</h2>
+      <div class="sub__box">
         <ul class="sub__list">
           <li><img src="assets/lp/i-lightning.svg" alt="" width="32" height="32">Build strength from within</li>
           <li><img src="assets/lp/i-sparkle.svg" alt="" width="32" height="32">Support muscle, skin &amp; joint health</li>
           <li><img src="assets/lp/i-calendar.svg" alt="" width="32" height="32">Stay consistent with your daily nutrition</li>
           <li><img src="assets/lp/i-female.svg" alt="" width="32" height="32">Formulated specifically for women over 40</li>
         </ul>
-      <a class="btn sub__btn" href="#shop">subscribe and save up to 15%</a>
+      <a class="btn sub__btn" href="#shop"><span class="sub__btn-l">subscribe and save 15%</span><span class="sub__btn-s">Subscribe and save 15%</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -415,6 +462,8 @@
   </div>
 </footer>
 
-<script src="lp.js" defer></script>
+<script src="lp.js?v=20261216b" defer></script>
+
+<script src="lab.js?v=20261216b"></script>
 </body>
 </html>

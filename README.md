@@ -1,10 +1,5 @@
 # Rebellion Body homepage (design preview)
 
-Static homepage concepts for Rebellion Body, served with GitHub Pages.
+One page, the chosen homepage design, served with GitHub Pages. It asks search engines not to index it (`robots.txt` and a `noindex` tag).
 
-- `/` : Version A (frozen), with the A / B / C switcher
-- `/landing-b.html` : Version B
-- `/landing-c.html` : Version C
-- `/landing-a-lab.html?std=8&ess=0&hov=cta` : A lab, the current work (add `&ui=off` to hide the lab panel)
-
-Plain HTML, CSS and JS with no build step. The working copy and design notes live in the `rebelion/` project folder; this repo is its `site/` folder.
+Built by `tools/build_publish.py` in the design project from the lab page (picks std 8, essentials 0, card hover "Shop" button). Don't edit here: change the design project, run the script, then commit and push this folder.

@@ -1180,3 +1180,6 @@ html[data-ui="off"] .lab-panel,html[data-ui="off"] .vsw{display:none!important}
 }
 @media (min-width:768px) and (max-width:1023px){.hd__menu nav{max-width:calc(100% - 64px)}}
 @media (max-width:767px){.hd__icons a[aria-label="Account"]{display:none}}
+
+/* Subscribe title: 32px from tablet up (client, 15 Dec); phones stay 24px */
+@media (min-width:768px){.b-sub .sub__title{font-size:32px;letter-spacing:-.64px;line-height:1.2}}

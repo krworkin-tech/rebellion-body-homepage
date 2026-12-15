@@ -4,8 +4,9 @@
   root.classList.add('js');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- version switcher ---------- */
-  const versions = [['A', 'index.html'], ['B', 'landing-b.html'], ['C', 'landing-c.html']];
+  /* ---------- version switcher (not on the published page: <html data-final>) ---------- */
+  if (!('final' in root.dataset)) {
+  const versions =[['A', 'index.html'], ['B', 'landing-b.html'], ['C', 'landing-c.html']];
   const here = document.body.classList.contains('v-c') ? versions[2][1]
     : document.body.classList.contains('v-b') ? versions[1][1] : versions[0][1];
   const sw = document.createElement('nav');
@@ -36,6 +37,7 @@
     const i = ['1', '2', '3'].indexOf(e.key);
     if (i > -1) sw.querySelectorAll('a')[i].click();
   });
+  }
 
   /* ---------- hero intro + parallax ---------- */
   requestAnimationFrame(() => document.body.classList.add('is-loaded'));
