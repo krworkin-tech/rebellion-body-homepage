@@ -1,0 +1,20 @@
+/* Version 2: our changes on top of Andrej's direction B. Linked after the theme's own CSS
+   by tools/build_version2.mjs; his package itself is left as he delivered it. */
+
+/* Product cards ("Start with one. Or all three."): one under the other on phones and tablets.
+   The theme's desktop row (three across from 990px) is unchanged. */
+@media (max-width: 989px) {
+  .rb-product-row__list {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    scroll-snap-type: none;
+    padding-bottom: 0;
+  }
+}
+/* tablets: a full-width card would make the square pouch photo ~680px tall, so the photo box is 3:2
+   there (the pouch is fitted, not cropped). Phones keep the theme's square. */
+@media (min-width: 600px) and (max-width: 989px) {
+  .rb-product-row .rb-card__media .rb-media { aspect-ratio: 3 / 2 !important; }
+}
