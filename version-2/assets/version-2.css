@@ -25,3 +25,19 @@
 @media (min-width: 990px) {
   .rb-buybox--editorial { max-width: 100%; }
 }
+
+/* "Give it 60 days." guarantee section: hidden (client, 15 Dec). Its neighbours "Behind every scoop" and
+   the FAQ are both ivory, so the FAQ drops its top padding: one 80px gap between them, not two. */
+/* every section sits in its own div.shopify-section, so hide and match the wrappers */
+.shopify-section:has(> .rb-guarantee) { display: none; }
+.shopify-section:has(> .rb-guarantee) + .shopify-section > .rb-faq { padding-top: 0; }
+
+/* Header: sticks to the top of the screen. It slides away while you scroll down and comes back as soon
+   as you scroll up (class toggled by version-2.js). The theme's own sticky header sat inside a wrapper as
+   tall as itself, so it never stuck; the wrapper is made sticky instead. The shipping bar above scrolls away. */
+#shopify-section-header { position: sticky; top: 0; z-index: 30; transition: transform .35s cubic-bezier(.22, 1, .36, 1); }
+#shopify-section-header.is-hidden { transform: translateY(-100%); }
+@media (prefers-reduced-motion: reduce) { #shopify-section-header { transition: none; } }
+
+/* Header menu items: 20px (client, 15 Dec), in the desktop row and the phone/tablet menu */
+.rb-header__nav a, .rb-header__drawer-nav a { font-size: 1.25rem; }
