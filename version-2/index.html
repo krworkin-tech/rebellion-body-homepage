@@ -442,8 +442,8 @@ details .ans{padding:0 44px 24px 0;color:var(--muted)}
 .news input{flex:1;min-width:0;min-height:50px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;padding:0 18px;font:inherit;font-size:16px}
 .news input::placeholder{color:#cbb8bd}
 .news .btn{min-height:50px;padding:10px 20px;font-size:15px}
-.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.pay img{height:24px;width:auto;border-radius:4px;background:#fff}
+.pay{display:flex;gap:clamp(4px,.5vw,8px);margin-top:22px}
+.pay img{flex:0 1 38px;min-width:0;height:auto;aspect-ratio:30/19;border-radius:4px;background:#fff}
 .f-bot{display:flex;justify-content:space-between;gap:24px;padding-top:28px;flex-wrap:wrap;font-size:14px;color:#cbb8bd}
 .f-bot p{max-width:760px}
 @media (max-width:1000px){.f-top{grid-template-columns:1fr 1fr}}

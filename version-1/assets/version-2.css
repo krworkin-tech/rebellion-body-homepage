@@ -22,6 +22,9 @@
   .rb-g60 { display: grid; align-items: center; min-height: clamp(22.5rem, 36.4vw, 28.4rem); }
   .rb-g60__photo { position: absolute; inset: 0; z-index: -1; }
   .rb-g60__photo img { height: 100%; aspect-ratio: auto; }
-  .rb-g60__photo::after { content: ""; position: absolute; inset: -1px; background: linear-gradient(90deg, color-mix(in srgb, var(--c-terra) 8%, var(--c-cream)), transparent 61%); }
-  .rb-g60__copy { width: 43%; padding: 2.5rem 0 2.5rem 4rem; }
+  .rb-g60__photo::after { content: ""; position: absolute; inset: -1px; background: linear-gradient(90deg, var(--fade) 20%, color-mix(in srgb, var(--fade) 86%, transparent) 31%, color-mix(in srgb, var(--fade) 45%, transparent) 42%, transparent 54%); --fade: color-mix(in srgb, var(--c-terra) 8%, var(--c-cream)); }
+  .rb-g60__copy { width: 44%; padding: 2.5rem 0 2.5rem clamp(2.5rem, 5vw, 4rem); } /* ends before the bottle */
+  .rb-g60__seal { width: clamp(6.75rem, 10.6vw, 9.2rem); height: clamp(6.75rem, 10.6vw, 9.2rem); }
+  .rb-g60__num { font-size: clamp(1.9rem, 3vw, 2.6rem); }
+  .rb-g60__num small { font-size: clamp(.75rem, 1.15vw, 1rem); }
 }
