@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Rebellion Body | Version 3</title>
+<meta name="claude:search" content="Version two of a conversion-focused homepage for a women’s strength supplement brand, set in Instrument Sans. Shoppers compare a founder’s before-and-after photos with a drag slider, browse collagen, beef protein and creatine with hover photo swaps, build a morning, post-workout and anytime routine, and add a bundle to a slide-out cart. Plum, apricot and cream palette; e-commerce landing page mock-up.">
+<meta name="description" content="Clinically dosed collagen, grass-fed beef protein and creatine for women in midlife. Founded by Denise, 56. 60-day guarantee. Save 15% when you subscribe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --plum-900:#300f1a;      /* Deep Plum */
+  --plum:#7d4558;          /* Mauve Plum — primary */
+  --plum-hover:#683848;
+  --terra:#d58e64;         /* Terra Cota — decorative */
+  --terra-ink:#9a5634;     /* terra for text, 5.3:1 on cream */
+  --apricot:#ecccb7;
+  --cream:#f9f6ee;
+  --ivory:#fefffd;
+  --line:#e9e1d6;
+  --muted:#5b4a50;
+  --ink:var(--plum-900);
+  --grad:linear-gradient(120deg,#cc8e96 0%,#eea78f 90%);
+  --r-lg:24px; --r:16px; --r-sm:12px;
+  --shadow:0 18px 40px -20px rgba(48,15,26,.35);
+  --container:1200px;
+  --gutter:clamp(20px,5vw,40px);
+  --section:clamp(80px,9vw,120px);
+  --font:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--font);font-size:17px;line-height:1.6;color:var(--ink);background:var(--ivory);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(46px,6.2vw,84px);letter-spacing:-.035em}
+h2{font-size:clamp(36px,4.4vw,58px)}
+h3{font-size:22px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+.container{width:100%;max-width:calc(var(--container) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
+.section{padding:var(--section) 0}
+.cream{background:var(--cream)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--plum);margin-bottom:18px}
+.lead{font-size:clamp(17px,1.35vw,19px);color:var(--muted);line-height:1.65}
+.head{max-width:740px;margin:0 auto 56px;text-align:center}
+.head .lead{margin-top:18px}
+.head-split{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:48px}
+.head-split .lead{max-width:360px}
+.ico{width:24px;height:24px;flex:none}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--plum-900);color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:8px}
+.dark :focus-visible{outline-color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 30px;border-radius:999px;border:0;font-weight:600;font-size:17px;line-height:1.2;text-decoration:none;text-align:center;transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn .ico{width:20px;height:20px;transition:transform .2s}
+.btn:hover .ico{transform:translateX(3px)}
+.btn-primary{background:var(--plum);color:#fff;box-shadow:0 10px 24px -12px rgba(125,69,88,.9)}
+.btn-primary:hover{background:var(--plum-hover)}
+.btn-grad{background:var(--grad);color:var(--plum-900)}
+.btn-light{background:#fff;color:var(--plum-900)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px currentColor}
+.btn-ghost:hover{background:var(--plum-900);color:#fff;box-shadow:none}
+.btn-block{width:100%}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;border-bottom:1.5px solid currentColor;padding:10px 0;min-height:44px}
+.link .ico{width:18px;height:18px}
+.stars{display:inline-flex;gap:2px;color:var(--terra)}
+.stars svg{width:17px;height:17px;fill:currentColor;stroke:none}
+
+/* announce + header */
+.announce{background:var(--plum-900);color:#fff;font-size:14px}
+.announce .container{display:flex;justify-content:center;gap:40px;padding-top:10px;padding-bottom:10px}
+.announce span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.announce .ico{width:16px;height:16px;color:var(--apricot)}
+@media (max-width:1000px){.announce span:nth-child(3){display:none}}@media (max-width:760px){.announce span+span{display:none}}
+.header{position:sticky;top:0;z-index:60;background:rgba(254,255,253,.94);backdrop-filter:blur(12px) saturate(1.4);border-bottom:1px solid rgba(48,15,26,.08)}
+.header .container{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
+.logo{display:block;flex:none;padding:10px 0}
+.logo img{width:210px;height:auto}
+.nav{display:flex;align-items:center;gap:4px}
+.nav>a,.nav>div>button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:16px;background:none;border:0;white-space:nowrap}
+.nav>a:hover,.nav>div>button:hover{background:var(--cream)}
+.nav .ico{width:16px;height:16px;transition:transform .2s}
+.dd{position:relative}
+.dd-panel{position:absolute;top:calc(100% + 10px);left:0;width:min(640px,90vw);background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dd-panel[hidden]{display:none}
+.dd[data-open="true"] button .ico{transform:rotate(180deg)}
+.dd-panel ul{list-style:none;margin:0;padding:0}
+.dd-panel li a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:12px;text-decoration:none;font-weight:500}
+.dd-panel li a:hover{background:var(--cream)}
+.dd-panel li img{width:44px;height:44px;object-fit:contain;background:#f8f3f2;border-radius:10px;padding:3px}
+.dd-promo{background:var(--cream);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px}
+.dd-promo img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.dd-promo b{font-size:17px}
+.actions{display:flex;align-items:center;gap:6px}
+.icon-btn{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:none;border:0;text-decoration:none}
+.icon-btn:hover{background:var(--cream)}
+.count{position:absolute;top:2px;right:0;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--plum);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.count[data-empty="true"]{display:none}
+.header .btn{min-height:46px;padding:10px 22px;font-size:15px;margin-left:6px}
+.menu-btn{display:none}
+@media (max-width:1180px){.header .btn{display:none}}
+@media (max-width:960px){
+  .nav{display:none}.menu-btn{display:inline-grid}
+  .nav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:78px;left:0;right:0;background:#fff;padding:12px var(--gutter) 24px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .nav.open>a,.nav.open>div>button{min-height:52px;font-size:18px;width:100%;justify-content:space-between;border-radius:12px}
+  .dd-panel{position:static;width:auto;grid-template-columns:1fr;box-shadow:none;border:0;padding:4px 0 8px}
+  .dd-promo{display:none}
+}
+@media (max-width:520px){.logo img{width:160px}.actions .acct{display:none}}
+
+/* hero */
+.hero{position:relative;background:#eef0f2;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 28%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(243,244,245,.97) 0%,rgba(243,244,245,.92) 36%,rgba(243,244,245,0) 58%)}
+.hero .container{position:relative;min-height:min(800px,calc(100svh - 118px));display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:40px;padding-top:64px;padding-bottom:64px}
+.hero-copy{max-width:600px}
+.rating{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px;font-weight:500;margin-bottom:22px}
+.rating b{font-weight:700}
+.hero h1{margin-bottom:24px}
+.hero .lead{color:#3e2b32;max-width:510px;margin-bottom:34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.assure{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:26px 0 0;padding:0;font-size:15px;font-weight:500}
+.assure li{display:flex;align-items:center;gap:8px}
+.assure .ico{width:18px;height:18px;color:var(--plum)}
+.hero-proof{justify-self:end;align-self:end;margin-bottom:-8px}
+
+/* compare (before / after) */
+.compare{--pos:50%;position:relative;overflow:hidden;border-radius:var(--r-lg);background:#ddd;user-select:none;touch-action:pan-y;isolation:isolate}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;pointer-events:none}
+.compare .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.compare .divider{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none;z-index:2}
+.compare .knob{position:absolute;top:50%;left:var(--pos);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff;color:var(--plum-900);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);pointer-events:none;z-index:3}
+.compare .knob .ico{width:24px;height:24px}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:4}
+.compare:has(input:focus-visible) .knob{outline:3px solid var(--plum);outline-offset:3px}
+.tag{position:absolute;bottom:14px;z-index:2;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;pointer-events:none}
+.tag-b{left:14px;background:rgba(255,255,255,.95);color:var(--plum-900)}
+.tag-a{right:14px;background:var(--plum);color:#fff}
+.proof-card{width:300px;background:#fff;border-radius:28px;padding:10px;box-shadow:0 30px 60px -24px rgba(48,15,26,.5);transform:rotate(2.5deg)}
+.proof-card .compare{aspect-ratio:526/650;border-radius:20px}
+.proof-card p{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 8px 4px;font-size:15px;font-weight:600}
+.proof-card p span{color:var(--muted);font-weight:500;font-size:14px}
+@media (max-width:1080px){.proof-card{width:240px}}
+@media (max-width:860px){
+  .hero{display:flex;flex-direction:column;background:#f3f4f5}
+  .hero-bg{position:relative;height:300px}
+  .hero-bg img{object-position:78% 22%}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(243,244,245,0) 55%,#f3f4f5 100%)}
+  .hero .container{grid-template-columns:1fr;min-height:0;padding-top:0;padding-bottom:56px;gap:32px}
+  .hero-proof{justify-self:stretch;margin:0}
+  .proof-card{width:100%;transform:none}
+  .proof-card .compare{aspect-ratio:4/3.4}
+  .ctas .btn{flex:1 1 100%}
+}
+
+/* trust bar */
+.trust{background:var(--plum-900);color:#fff}
+.trust ul{list-style:none;margin:0;padding:20px 0;display:flex;justify-content:space-between;gap:24px}
+.trust li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500;white-space:nowrap}
+.trust .ico{color:var(--apricot);width:22px;height:22px}
+@media (max-width:1100px){.trust ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}}
+@media (max-width:640px){.trust ul{grid-template-columns:1fr;gap:12px;padding:18px 0}.trust li{font-size:15px}}
+
+/* press marquee */
+.press{border-bottom:1px solid var(--line);padding:30px 0}
+.press .container{display:flex;align-items:center;gap:32px}
+.press-label{flex:none;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.marquee{position:relative;overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee:hover .marquee-track,.marquee:focus-within .marquee-track,.paused .marquee-track{animation-play-state:paused}
+.marquee ul{display:flex;align-items:center;gap:72px;list-style:none;margin:0;padding:0 36px}
+.marquee li a{display:flex;align-items:center;height:48px;filter:grayscale(1);opacity:.62;transition:opacity .2s,filter .2s;text-decoration:none}
+.marquee li a:hover,.marquee li a:focus-visible{filter:none;opacity:1}
+.marquee img{height:26px;width:auto}
+.marquee .nyp img{height:22px}
+.wordmark{font-weight:700;font-size:20px;letter-spacing:.02em;color:#222;white-space:nowrap}
+.wordmark.ceo{letter-spacing:.18em;font-size:17px}
+.wordmark.db{font-style:italic;letter-spacing:-.02em}
+@keyframes slide{to{transform:translateX(-50%)}}
+.pause{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center}
+.pause .ico{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){.marquee-track{width:auto}.marquee ul[aria-hidden]{display:none}.marquee ul{flex-wrap:wrap;gap:24px 48px}.pause{display:none}.marquee{mask-image:none}}
+@media (max-width:700px){.press .container{flex-wrap:wrap;gap:16px}.press-label{width:100%;order:-1}}
+
+/* product cards */
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s ease,transform .3s ease}
+.card:hover{box-shadow:0 28px 50px -28px rgba(48,15,26,.45);transform:translateY(-4px)}
+.media{position:relative;aspect-ratio:1/0.9;background:#fff;overflow:hidden}
+.media img{position:absolute;inset:0;width:100%;height:100%;transition:opacity .45s ease,transform .6s ease}
+.media{background:#f8f3f2}
+.media .pack{object-fit:contain;padding:6% 12%;mix-blend-mode:multiply}
+.media .use{object-fit:cover;opacity:0;transform:scale(1.06)}
+.card:hover .media .use,.card:focus-within .media .use{opacity:1;transform:none}
+.card:hover .media .pack,.card:focus-within .media .pack{opacity:0}
+.badge{position:absolute;top:16px;left:16px;z-index:2;background:var(--plum-900);color:#fff;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.badge.t{background:var(--terra-ink)}
+.body{background:var(--cream);padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.body .rate{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.body .rate .stars svg{width:15px;height:15px}
+.body h3{font-size:22px}
+.body .desc{font-size:16px;color:var(--muted);line-height:1.55}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .now{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.price s{color:var(--muted);font-size:17px}
+.price .save{font-size:13px;font-weight:700;color:var(--plum-900);background:var(--apricot);padding:4px 10px;border-radius:999px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.flavor{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.flavor legend{float:left;font-size:16px;padding:0;white-space:nowrap}
+.flavor legend b{font-weight:600}
+.sw{display:flex;gap:2px;flex:none}
+.sw label{position:relative}
+.sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.sw span{display:block;width:38px;height:38px;border-radius:50%;padding:5px;border:2px solid transparent;background-clip:content-box}
+.sw input:checked+span{border-color:var(--plum-900)}
+.sw input:focus-visible+span{outline:3px solid var(--plum);outline-offset:2px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);background:#fff;border-radius:var(--r-sm);padding:10px 14px;min-height:50px;cursor:pointer;font-size:16px}
+.opt input{width:20px;height:20px;margin:0;accent-color:var(--plum);flex:none}
+.opt>span{flex:1;line-height:1.3}
+.opt small{display:block;color:var(--terra-ink);font-weight:600;font-size:13px}
+.opt b{font-weight:700}
+.opt:has(input:checked){border-color:var(--plum);background:#fffaf6}
+.card .btn{margin-top:auto}
+@media (max-width:1000px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:660px){.products{grid-template-columns:1fr}.head-split{flex-direction:column;align-items:flex-start}}
+
+/* ritual */
+.rituals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ritual{position:relative;border-radius:28px;overflow:hidden;padding:28px;display:flex;flex-direction:column;min-height:560px;isolation:isolate}
+.ritual .when{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.ritual .when span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.7)}
+.ritual .when .ico{width:22px;height:22px}
+.ritual h3{font-size:28px;margin:22px 0 10px;letter-spacing:-.02em}
+.ritual p{font-size:16px;line-height:1.55}
+.ritual figure{margin:28px 0 0;margin-top:auto;position:relative;height:270px;border-radius:20px;background:#f8f3f2;overflow:hidden;box-shadow:0 20px 40px -24px rgba(48,15,26,.45)}
+.ritual figure::after{content:"";position:absolute;left:18%;right:18%;bottom:14px;height:18px;border-radius:50%;background:rgba(48,15,26,.14);filter:blur(8px)}
+.ritual figure img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:92%;width:auto;max-width:none;mix-blend-mode:multiply;transition:transform .5s ease;z-index:1}
+.ritual:hover figure img{transform:translate(-50%,-53%) rotate(-2deg)}
+.ritual .how{margin-bottom:28px}
+.ritual .how{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.ritual .how li{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.65)}
+.ritual ul{list-style:none;margin:0;padding:0}
+.r-am{background:radial-gradient(120% 80% at 80% 0%,#fde3cf 0%,#f6cdb4 45%,#efbfa6 100%);color:var(--plum-900)}
+.r-am p{color:#4a2a30}
+.r-pw{background:radial-gradient(120% 90% at 20% 0%,#8e5466 0%,var(--plum) 45%,#5e3141 100%);color:#fff}
+.r-pw p{color:#f6e8ec}
+.r-pw .when span,.r-pw .how li{background:rgba(255,255,255,.16)}
+.r-any{background:radial-gradient(120% 80% at 50% 0%,#fff 0%,var(--cream) 50%,#efe6d6 100%);color:var(--plum-900);border:1px solid var(--line)}
+.r-any p{color:var(--muted)}
+.r-any .how li,.r-any .when span{background:#fff}
+.protocol{margin-top:24px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:32px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:20px 28px 20px 20px}
+.protocol img{width:220px;border-radius:18px;aspect-ratio:16/10;object-fit:cover}
+.protocol h3{font-size:26px;margin-bottom:6px}
+.protocol p{color:var(--muted);font-size:16px}
+.protocol .buy{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.protocol .price .now{font-size:34px}
+@media (max-width:1000px){.rituals{grid-template-columns:1fr}.ritual{min-height:0}.ritual figure{height:220px;margin-top:24px}.protocol{grid-template-columns:1fr;text-align:left}.protocol img{width:100%}.protocol .buy{align-items:stretch}}
+
+/* split sections (alternating, equal height) */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:stretch}
+.split .pic{position:relative;min-height:560px;border-radius:28px;overflow:hidden}
+.split .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .copy{display:flex;flex-direction:column;justify-content:center;padding:12px 0}
+.split.rev .pic{order:2}
+.split .compare{position:absolute;inset:0;border-radius:28px}
+.split h2{margin-bottom:22px}
+.split .lead+.lead{margin-top:16px}
+@media (max-width:900px){.split{grid-template-columns:1fr}.split.rev .pic{order:0}.split .pic{min-height:440px}}
+
+.quote{margin:28px 0;padding:6px 0 6px 22px;border-left:3px solid var(--terra);font-size:24px;line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.sig{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.sig img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.sig b{display:block}.sig span{font-size:15px;color:var(--muted)}
+.drag-hint{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:8px;background:rgba(48,15,26,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;pointer-events:none;white-space:nowrap}
+.drag-hint .ico{width:18px;height:18px}
+
+.feats{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.feats li{display:flex;flex-direction:column;gap:10px}
+.feats .fi{width:56px;height:56px;border-radius:16px;background:var(--cream);color:var(--plum);display:grid;place-items:center}
+.feats .fi .ico{width:28px;height:28px}
+.feats h3{font-size:18px}
+.feats p{font-size:16px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.feats{grid-template-columns:1fr}}
+
+.checks{list-style:none;margin:28px 0 34px;padding:0;display:grid;gap:18px}
+.checks li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.checks .fi{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--plum);display:grid;place-items:center;border:1px solid var(--line)}
+.checks .fi .ico{width:22px;height:22px}
+.checks b{display:block;font-size:17px}
+.checks span{color:var(--muted);font-size:16px}
+
+/* compare table */
+.table-wrap{max-width:900px;margin:0 auto;overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
+th,td{padding:18px 20px;text-align:center;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font-weight:700;font-size:15px;background:var(--cream)}
+thead th.us{background:var(--plum);color:#fff}
+tbody th{text-align:left;font-weight:500}
+td.us{background:#fdf7f4}
+.yes,.no{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%}
+.yes{background:var(--plum);color:#fff}.no{background:#efe7e1;color:#6b5a60}
+.yes .ico,.no .ico{width:16px;height:16px;stroke-width:2.6}
+@media (max-width:560px){th,td{padding:14px 8px;font-size:15px}thead th{font-size:13px}tbody th{padding-left:14px}}
+
+/* reviews carousel */
+.rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.rev-sum{display:flex;align-items:center;gap:12px;margin-top:16px;font-weight:500}
+.rev-sum b{font-size:28px;font-weight:700;letter-spacing:-.02em}
+.arrows{display:flex;gap:10px}
+.arrow{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--plum-900);background:transparent;display:grid;place-items:center;transition:background .2s,color .2s}
+.arrow:hover{background:var(--plum-900);color:#fff}
+.arrow:disabled{opacity:.35;cursor:default;background:transparent;color:inherit}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 0 8px;list-style:none;margin:0}
+.rail::-webkit-scrollbar{display:none}
+.rail>li{scroll-snap-align:start;min-width:0}
+.review{height:100%;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
+.review img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 15%}
+.review div{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.review blockquote{margin:0;font-size:16px;line-height:1.55}
+.review footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px}
+.review footer span{display:inline-flex;align-items:center;gap:6px;color:#2f6b4a;font-weight:600;font-size:13px}
+.review footer .ico{width:16px;height:16px}
+@media (max-width:1100px){.rail{grid-auto-columns:calc((100% - 48px)/3)}}
+@media (max-width:820px){.rail{grid-auto-columns:calc((100% - 24px)/2)}}
+@media (max-width:560px){.rail{grid-auto-columns:84%}}
+
+/* coaching */
+.programs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.program{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
+.program .ph{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--cream)}
+.program .ph>img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.program:hover .ph>img{transform:scale(1.04)}
+.program .pb{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.program .kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--plum)}
+.program h3{font-size:26px;letter-spacing:-.02em}
+.program p{color:var(--muted);font-size:16px}
+.program ul{list-style:none;margin:2px 0 10px;padding:0;display:grid;gap:8px;font-size:16px}
+.program li{display:flex;gap:10px;align-items:flex-start}
+.program li .ico{width:20px;height:20px;color:var(--plum);margin-top:2px}
+.program .btn{margin-top:auto}
+.program.feat{background:var(--plum-900);color:#fff;border-color:var(--plum-900)}
+.program.feat p,.program.feat li{color:#f3e7ea}
+.program.feat .kick,.program.feat li .ico{color:var(--apricot)}
+.phone{position:absolute;left:56%;top:26px;transform:translateX(-50%) rotate(-6deg);width:40%;aspect-ratio:9/18;border-radius:28px;background:#151012;padding:7px;box-shadow:0 24px 40px -16px rgba(48,15,26,.5)}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.phone::before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:34%;height:12px;border-radius:999px;background:#151012;z-index:2}
+.phone.back{left:34%;top:44px;transform:translateX(-50%) rotate(-12deg);width:34%}
+.phone-bg{background:radial-gradient(90% 90% at 50% 100%,var(--apricot),var(--cream))}
+@media (max-width:1000px){.programs{grid-template-columns:1fr}}
+
+/* guarantee */
+.guarantee{background:var(--plum-900);color:#fff;border-radius:32px;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative;overflow:hidden}
+.guarantee::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(236,204,183,.18),transparent 70%)}
+.seal{position:relative;width:236px;height:236px;flex:none}
+.seal svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+.seal .core{position:absolute;inset:34px;border-radius:50%;background:var(--grad);display:grid;place-items:center;text-align:center;color:var(--plum-900);box-shadow:inset 0 0 0 6px rgba(255,255,255,.35)}
+.seal .core b{display:block;font-size:64px;line-height:.9;letter-spacing:-.04em}
+.seal .core span{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.guarantee h2{margin-bottom:16px}
+.guarantee .lead{color:#efe2e6;max-width:560px}
+.g-points{list-style:none;margin:26px 0 30px;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.g-points li{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.g-points .ico{width:18px;height:18px;color:var(--apricot)}
+@media (max-width:820px){.guarantee{grid-template-columns:1fr;justify-items:start}.seal{width:200px;height:200px}.seal .core{inset:28px}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.faq-side .lead{margin-top:16px}
+details{border-bottom:1px solid #ddd0c4}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;font-weight:600;font-size:18px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary .ico{transition:transform .25s ease}
+details[open] summary .ico{transform:rotate(45deg)}
+details .ans{padding:0 44px 24px 0;color:var(--muted)}
+@media (max-width:860px){.faq{grid-template-columns:1fr}}
+
+/* lead magnet */
+.magnet{background:var(--plum-900);color:#fff;border-radius:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
+.magnet .mc{padding:clamp(32px,5vw,64px);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.magnet .eyebrow{color:var(--apricot);margin:0}
+.magnet p{color:#efe2e6}
+.magnet .btn{align-self:flex-start}
+.magnet .small{font-size:15px;color:#d9c7cc}
+.magnet .small a{color:#fff;text-underline-offset:3px}
+.sheet-stage{position:relative;min-height:440px;background:radial-gradient(80% 80% at 60% 40%,#5b2a3a,var(--plum-900));display:grid;place-items:center;perspective:1200px;overflow:hidden}
+.sheet{position:relative;width:300px;aspect-ratio:8.5/11;background:#fffdf8;border-radius:10px;box-shadow:0 40px 70px -20px rgba(0,0,0,.6);color:var(--plum-900);padding:22px 20px;transform:rotate(-5deg);font-size:10px;line-height:1.35;display:flex;flex-direction:column;gap:10px}
+.sheet.back{position:absolute;transform:translate(46px,-18px) rotate(7deg);background:#f4ead9;box-shadow:0 30px 50px -20px rgba(0,0,0,.5)}
+.sheet .sh-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid var(--plum-900);padding-bottom:8px}
+.sheet .sh-top img{width:96px}
+.sheet .sh-top em{font-style:normal;font-weight:700;font-size:8px;letter-spacing:.12em;color:var(--terra-ink)}
+.sheet .sh-title{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.sheet .sh-title span{display:block;color:var(--plum)}
+.sheet .sh-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sheet .sh-cols div{background:var(--cream);border-radius:8px;padding:8px}
+.sheet .sh-cols b{display:block;font-size:10px;margin-bottom:4px;color:var(--plum)}
+.sheet .sh-cols i{display:block;font-style:normal;border-bottom:1px dashed #e3d6c6;padding:2px 0}
+.sheet .sh-bar{display:flex;height:10px;border-radius:999px;overflow:hidden}
+.sheet .sh-bar i{display:block}
+.sheet .sh-foot{margin-top:auto;display:flex;justify-content:space-between;font-weight:600;font-size:8.5px;color:var(--muted)}
+.sheet-badge{position:absolute;right:13%;bottom:12%;background:var(--grad);color:var(--plum-900);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;transform:rotate(6deg);box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+@media (max-width:860px){.magnet{grid-template-columns:1fr}.sheet-stage{min-height:380px;order:-1}.sheet{width:240px}}
+
+/* instagram marquee */
+.ig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:32px;flex-wrap:wrap}
+.ig-head .right{display:flex;align-items:center;gap:12px}
+.ig .marquee{mask-image:none}
+.ig .marquee-track{animation-duration:55s}
+.ig .marquee ul{gap:16px;padding:0 8px}
+.ig .marquee li a{filter:none;opacity:1;height:auto;display:block;width:240px;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden}
+.ig .marquee img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ig .marquee li a:hover img{transform:scale(1.05)}
+@media (prefers-reduced-motion:reduce){.ig .marquee ul{flex-wrap:nowrap;overflow-x:auto}}
+
+/* footer */
+.footer{background:var(--plum-900);color:#e9dbdf;padding:80px 0 40px;font-size:15px}
+.footer a{text-decoration:none}.footer a:hover{color:#fff;text-decoration:underline}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.14)}
+.footer h2{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.footer ul a{display:inline-block;padding:7px 0}
+.f-logo img{width:220px;margin-bottom:18px}
+.social{display:flex;gap:8px;margin-top:20px}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.25)}
+.social .ico{width:20px;height:20px}
+.news{display:flex;gap:8px;margin-top:14px}
+.news input{flex:1;min-width:0;min-height:50px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;padding:0 18px;font:inherit;font-size:16px}
+.news input::placeholder{color:#cbb8bd}
+.news .btn{min-height:50px;padding:10px 20px;font-size:15px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pay img{height:24px;width:auto;border-radius:4px;background:#fff}
+.f-bot{display:flex;justify-content:space-between;gap:24px;padding-top:28px;flex-wrap:wrap;font-size:14px;color:#cbb8bd}
+.f-bot p{max-width:760px}
+@media (max-width:1000px){.f-top{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.f-top{grid-template-columns:1fr}}
+
+/* sticky mobile, drawer, toast */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-top:1px solid var(--line);padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;gap:14px;box-shadow:0 -10px 30px -14px rgba(48,15,26,.3);transform:translateY(110%);transition:transform .25s ease}
+.sticky.show{transform:none}
+.sticky div{font-size:14px;line-height:1.3}.sticky b{display:block;font-size:16px}
+.sticky .btn{flex:1;min-height:48px;padding:10px 16px;font-size:16px}
+@media (max-width:860px){.sticky{display:flex}body{padding-bottom:76px}}
+.backdrop{position:fixed;inset:0;background:rgba(48,15,26,.45);z-index:90;opacity:0;pointer-events:none;transition:opacity .2s}
+.backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;z-index:100;display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .28s ease,visibility .28s}
+.drawer.open{transform:none;visibility:visible}
+.dr-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.dr-head h2{font-size:26px}
+.ship{padding:16px 24px;background:var(--cream);font-size:15px}
+.bar{height:8px;border-radius:999px;background:#eadfd3;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--plum);border-radius:999px;transition:width .3s}
+.items{flex:1;overflow:auto;padding:8px 24px;list-style:none;margin:0}
+.items li{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.items img{width:72px;height:72px;object-fit:contain;background:var(--cream);border-radius:12px}
+.items b{display:block;font-size:16px}.items span{font-size:14px;color:var(--muted)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;margin-top:6px}
+.qty button{width:36px;height:36px;border:0;background:none;border-radius:50%;font-size:18px}
+.qty output{min-width:22px;text-align:center;font-weight:700;font-size:15px}
+.empty{padding:48px 0;text-align:center;color:var(--muted);display:block!important;border:0!important}
+.dr-foot{padding:20px 24px calc(20px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:12px}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:18px}
+.dr-foot p{text-align:center;font-size:14px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--plum-900);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;z-index:110;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+
+/* ===== v2.1 feedback ===== */
+[hidden]{display:none!important}
+p,li{text-wrap:pretty}
+i,em{font-style:normal}
+h1,h2,h3,blockquote,.quote{text-wrap:balance}
+.head{max-width:980px}
+.h2-wide{font-size:clamp(30px,3.2vw,46px)}
+.head:has(.h2-wide){max-width:none}
+@media (min-width:1100px){.h2-wide{white-space:nowrap}}
+
+/* hero A: then & now */
+.hero2{position:relative}
+.hero-a{background:var(--cream);overflow:hidden}
+.hero-a .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:56px;padding-bottom:72px;min-height:min(780px,calc(100svh - 118px))}
+.h-copy{max-width:600px}
+.hero2 h1{margin-bottom:24px}
+.hero2 .lead{color:#3e2b32;max-width:510px;margin-bottom:34px}
+.then-now{position:relative;margin:0;justify-self:end;width:min(100%,520px);padding:0 0 0 90px}
+.tn-now{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px -30px rgba(48,15,26,.45)}
+.tn-now img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.tn-then{position:absolute;left:0;bottom:56px;width:190px;background:#fff;padding:8px 8px 0;border-radius:18px;transform:rotate(-5deg);box-shadow:0 24px 40px -20px rgba(48,15,26,.5)}
+.tn-then img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.tn-then .tn-tag{position:static;display:block;text-align:center;background:none;color:var(--plum-900);padding:8px 0 10px;font-size:15px}
+.tn-tag{position:absolute;top:16px;right:16px;background:var(--plum);color:#fff;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px}
+.tn-arrow{position:absolute;left:34px;bottom:268px;width:110px;color:var(--plum);transform:rotate(-8deg)}
+.tn-note{margin:18px 0 0 0;font-size:15px;color:var(--muted);max-width:420px}
+.tn-note b{color:var(--ink);font-weight:600}
+@media (max-width:900px){
+  .hero-a .container{grid-template-columns:1fr;min-height:0;padding-top:32px}
+  .then-now{justify-self:stretch;width:100%;padding-left:70px}
+  .tn-then{width:140px;bottom:72px}
+  .tn-arrow{display:none}
+  .ctas .btn{flex:1 1 100%}
+}
+
+/* hero B: photo + timeline strip */
+.hero-b{background:var(--plum-900);color:#fff}
+.hb-bg{position:absolute;inset:0 0 auto 0;height:calc(100% - 132px)}
+.hb-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hb-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(48,15,26,.94) 0%,rgba(48,15,26,.8) 38%,rgba(48,15,26,0) 64%)}
+.hb-inner{position:relative;min-height:min(640px,calc(100svh - 118px - 132px));display:flex;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero-b .lead{color:#f1e4e8}
+.hero-b .rating{color:#fff}
+.hero-b .assure .ico{color:var(--apricot)}
+.hero-b .btn-ghost{color:#fff}
+.hero-b .btn-ghost:hover{background:#fff;color:var(--plum-900)}
+.hb-strip{position:relative;background:var(--cream);color:var(--ink)}
+.hb-strip .container{display:flex;align-items:center;gap:20px;min-height:132px;padding-top:18px;padding-bottom:18px}
+.hb-thumb{width:72px;height:96px;object-fit:cover;object-position:50% 15%;border-radius:12px;flex:none}
+.hb-line{flex:1;min-width:0}
+.hb-labels{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px;font-size:15px}
+.hb-labels b{font-size:20px;font-weight:600}
+.hb-labels span{color:var(--muted)}
+.hb-track{display:flex;justify-content:space-between;align-items:center;height:12px;background:linear-gradient(90deg,var(--apricot),var(--plum)) center/100% 3px no-repeat}
+.hb-track i{width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--plum)}
+.hb-track i:first-child,.hb-track i:last-child{background:var(--plum)}
+.hb-link{flex:none;margin-left:12px}
+@media (max-width:860px){
+  .hb-bg{position:relative;height:320px}
+  .hb-bg::after{background:linear-gradient(180deg,rgba(48,15,26,0) 50%,var(--plum-900) 100%)}
+  .hb-inner{min-height:0;padding-top:8px}
+  .hb-strip .container{flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+  .hb-line{order:-1;flex-basis:100%}
+  .hb-labels span{display:none}
+  .hb-link{margin-left:auto}
+}
+
+/* buy box radios: custom, never solid black */
+.opt input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:50%;border:2px solid #a08f95;background:#fff;display:grid;place-items:center;cursor:pointer}
+.opt input:checked{border-color:var(--plum);background:var(--plum);box-shadow:inset 0 0 0 4px #fff}
+.opt input:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+.media{background:#f7f2f2}
+.media .pack{object-fit:cover;padding:0;mix-blend-mode:normal}
+.media{aspect-ratio:10/8}
+.body{gap:12px;padding:20px 22px 22px}
+
+/* rituals with real-life photos; product revealed on hover */
+.rituals .ritual{padding:0;min-height:0;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:var(--r-lg)}
+.r-media{position:relative;aspect-ratio:4/3.4;overflow:hidden}
+.r-media>img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.ritual:hover .r-media>img{transform:scale(1.04)}
+.r-media .when{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);color:var(--plum-900);padding:8px 14px 8px 10px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.02em;text-transform:none}
+.r-media .when .ico{width:18px;height:18px;color:var(--plum)}
+.r-prod{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:8px 8px 8px 8px;box-shadow:0 14px 30px -14px rgba(48,15,26,.5);transition:transform .35s ease,opacity .35s ease}
+.r-prod img{width:56px;height:56px;border-radius:10px;object-fit:cover;flex:none}
+.r-prod div{flex:1;min-width:0;line-height:1.3}
+.r-prod b{display:block;font-size:15px}
+.r-prod span{font-size:14px;color:var(--muted)}
+.r-add{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--plum);color:#fff;display:grid;place-items:center}
+.r-add:hover{background:var(--plum-hover)}
+.r-add .ico{width:20px;height:20px}
+@media (hover:hover){.r-prod{opacity:0;transform:translateY(calc(100% + 16px))}.ritual:hover .r-prod,.ritual:focus-within .r-prod{opacity:1;transform:none}}
+.r-body{padding:22px 24px 26px}
+.rituals .ritual h3{font-size:22px;margin:0 0 8px}
+.rituals .ritual p{color:var(--muted)}
+.rituals .how{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.rituals .how li{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--cream)}
+
+/* bundle A: big product stage */
+.bundle-a{margin-top:32px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.bA-img{background:#f9f5f4;min-height:460px;position:relative}
+.bA-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bA-copy{padding:clamp(28px,3.5vw,48px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.bA-badge{align-self:flex-start;background:var(--plum-900);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.bA-copy h3{font-size:clamp(28px,2.6vw,36px);letter-spacing:-.02em;line-height:1.1}
+.bA-copy>p{color:var(--muted)}
+.bA-inc{list-style:none;margin:4px 0;padding:0;display:grid;gap:8px}
+.bA-inc li{display:flex;align-items:center;gap:10px;font-weight:500}
+.bA-inc .ico{width:20px;height:20px;color:var(--plum)}
+.bA-copy .price .now{font-size:34px}
+.bA-fine{font-size:14px;color:var(--muted);text-align:center}
+@media (max-width:900px){.bundle-a{grid-template-columns:1fr}.bA-img{min-height:300px}}
+
+/* bundle B: three large product shots */
+.bundle-b{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3vw,32px)}
+.bB-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+.bB-head h3{font-size:clamp(28px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:6px}
+.bB-head p{color:var(--muted)}
+.bB-buy{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.bB-buy .price .now{font-size:34px}
+.bB-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bB-grid li{position:relative;border-radius:20px;overflow:hidden;background:#f7f2f2}
+.bB-grid img{width:100%;aspect-ratio:10/9;object-fit:cover;transition:transform .6s ease}
+.bB-grid li:hover img{transform:scale(1.04)}
+.bB-grid span{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:12px;padding:8px 12px;font-size:14px;color:var(--muted);line-height:1.3}
+.bB-grid b{display:block;color:var(--ink);font-size:15px}
+@media (max-width:760px){.bB-grid{grid-template-columns:1fr}}
+
+/* consistent icon style everywhere: outlined circle */
+.feats .fi,.checks .fi{width:52px;height:52px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--plum);display:grid;place-items:center}
+.feats .fi .ico,.checks .fi .ico{width:24px;height:24px}
+.checks li{grid-template-columns:52px 1fr}
+
+/* coaching app card */
+.app-bg{background:radial-gradient(90% 90% at 50% 100%,var(--apricot),var(--cream));display:grid;place-items:end center}
+.app-bg img{width:auto!important;height:94%!important;object-fit:contain!important}
+.program:hover .app-bg img{transform:translateY(-4px)}
+
+/* macro: one section */
+.magnet{background:radial-gradient(70% 90% at 85% 50%,#5b2a3a 0%,var(--plum-900) 70%);align-items:center}
+.m-img{padding:32px clamp(20px,4vw,56px) 32px 0;display:grid;place-items:center}
+.m-img img{width:min(100%,460px);filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+@media (max-width:860px){.m-img{padding:0 24px 32px;order:0}}
+
+/* press logos */
+.marquee .dbl{height:34px}
+
+.drag-hint{top:auto;bottom:64px}
+.program .kick{align-self:flex-start;font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;background:var(--cream);color:var(--plum-900);padding:5px 12px;border-radius:999px}
+.program.feat .kick{background:rgba(255,255,255,.14);color:#fff}
+/* preview switcher */
+.variants{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px 10px 8px 14px;box-shadow:0 16px 40px -16px rgba(48,15,26,.4);font-size:14px}
+.v-title{font-weight:700}
+.v-group{display:flex;align-items:center;gap:4px}
+.v-group span{color:var(--muted);margin-right:4px}
+.v-group button{min-width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:700}
+.v-group button[aria-pressed="true"]{background:var(--plum-900);color:#fff;border-color:var(--plum-900)}
+@media (max-width:860px){.variants{bottom:96px;left:8px;right:8px;justify-content:center}.v-title{display:none}}
+
+/* ===== round 4 ===== */
+.nw{white-space:nowrap}
+.btn-sm{min-height:44px;padding:9px 20px;font-size:15px;gap:8px;white-space:nowrap}
+.btn-ghost.btn-sm{box-shadow:inset 0 0 0 1.5px var(--line-strong,#cdbfc4);color:var(--plum-900)}
+.btn-ghost.btn-sm:hover{box-shadow:inset 0 0 0 1.5px var(--plum-900);background:#fff}
+.dark .btn-ghost.btn-sm,.hero-morph .btn-ghost.btn-sm{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.dark .btn-ghost.btn-sm:hover{background:#fff;color:var(--plum-900)}
+.head-split{align-items:flex-end}
+.head-split .lead.sub{max-width:none;margin-top:14px}
+.h2-wide{white-space:normal}
+
+/* hero A: full photo + story card */
+.hero-photo{position:relative;overflow:hidden;background:#efeae6}
+.hp-bg{position:absolute;inset:0}
+.hp-bg img{width:100%;height:100%;object-fit:cover;object-position:70% 28%}
+.hp-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(249,246,238,.97) 0%,rgba(249,246,238,.9) 34%,rgba(249,246,238,0) 60%)}
+.hp-inner{position:relative;min-height:min(760px,calc(100svh - 118px));display:flex;align-items:center;padding-top:56px;padding-bottom:72px}
+.hp-card{position:absolute;right:clamp(16px,4vw,56px);bottom:48px;margin:0;width:330px;display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-radius:22px;padding:12px 16px 12px 12px;box-shadow:0 24px 50px -24px rgba(48,15,26,.55);transform:rotate(-2deg)}
+.hp-card img{width:104px;height:138px;object-fit:cover;object-position:50% 15%;border-radius:14px}
+.hp-card figcaption{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.hp-card b{font-size:16px;line-height:1.3;font-weight:600;color:var(--plum-900)}
+.hp-age{font-size:13px;font-weight:600;background:var(--cream);color:var(--plum-900);padding:4px 10px;border-radius:999px}
+.hp-now{position:absolute;right:46%;top:30%;background:#fff;color:var(--plum-900);font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;box-shadow:0 10px 24px -12px rgba(48,15,26,.5)}
+@media (max-width:900px){
+  .hp-bg{position:relative;height:360px}
+  .hp-bg::after{background:linear-gradient(180deg,rgba(249,246,238,0) 60%,var(--cream) 100%)}
+  .hero-photo{background:var(--cream)}
+  .hp-inner{min-height:0;flex-direction:column;align-items:stretch;padding-top:8px;padding-bottom:40px}
+  .hp-card{position:relative;right:auto;bottom:auto;width:auto;transform:none;margin-top:28px}
+  .hp-now{top:-330px;right:20px}
+}
+
+/* hero B: morph 49 -> 56 */
+.hero-morph{background:var(--cream)}
+.hm-inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:48px;padding-bottom:64px;min-height:min(760px,calc(100svh - 118px))}
+.morph{position:relative;margin:0;justify-self:end;width:min(100%,440px);aspect-ratio:526/790;border-radius:28px;overflow:hidden;background:#ddd;box-shadow:0 30px 60px -30px rgba(48,15,26,.5)}
+.morph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:opacity,filter,transform}
+.m-after{opacity:0}
+.m-age{position:absolute;top:16px;left:16px;background:#fff;color:var(--plum-900);font-weight:600;font-size:16px;padding:8px 16px;border-radius:999px}
+.m-age b{display:inline-block;min-width:2ch;font-variant-numeric:tabular-nums}
+.m-cap{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.94);border-radius:18px;padding:12px 12px 12px 16px}
+.m-bar{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:10px}
+.m-bar i{display:block;height:100%;width:0;background:var(--grad)}
+.m-row{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;color:var(--plum-900)}
+.m-toggle{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--plum-900);display:grid;place-items:center}
+.m-toggle .ico{width:18px;height:18px}
+@media (max-width:900px){.hm-inner{grid-template-columns:1fr;min-height:0;padding-top:28px}.morph{justify-self:center}}
+
+/* rituals: equal heights, aligned details, background icon */
+.rituals .ritual{display:flex;flex-direction:column}
+.r-media{aspect-ratio:4/5}
+.r-media>img{object-position:50% 40%}
+.r-body{position:relative;overflow:hidden;flex:1;display:flex;flex-direction:column}
+.rituals .ritual h3{white-space:nowrap;position:relative}
+.rituals .ritual p{position:relative}
+.r-deco{position:absolute;right:16px;top:16px;width:112px;height:112px;color:var(--terra);opacity:.14;transform:rotate(-14deg);stroke-width:1.2}
+.rituals .how{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:0;position:relative}
+.rituals .how li{background:none;padding:0 12px;border-radius:0;font-size:14px;font-weight:600;color:var(--plum-900);border-left:1px solid var(--line)}
+.rituals .how li:first-child{padding-left:0;border-left:0}
+
+/* protocol block */
+.protocol2{margin-top:32px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.p2-img{background:linear-gradient(180deg,#f8f4f3,#efe7e3);display:grid;place-items:center;min-height:420px}
+.p2-img img{width:100%;height:auto}
+.p2-copy{padding:clamp(28px,3.5vw,48px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.p2-copy h3{font-size:clamp(28px,2.6vw,36px);letter-spacing:-.02em;line-height:1.1}
+.p2-sub{color:var(--muted)}
+.p2-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.p2-price .now{font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--plum-900)}
+.p2-price s{font-size:18px;color:var(--muted)}
+.p2-price .save{font-size:15px;font-weight:600;color:var(--terra-ink,#9a5634)}
+@media (max-width:900px){.protocol2{grid-template-columns:1fr}.p2-img{min-height:0}}
+
+/* app card: own background */
+.app-bg{background:linear-gradient(160deg,#f3d5c4 0%,#e5aa96 55%,#c98583 100%)!important;place-items:end center}
+.app-bg img{filter:drop-shadow(0 20px 28px rgba(48,15,26,.35))}
+
+/* guarantee: plain icon + text, tighter seal */
+.g-points{gap:12px 28px}
+.g-points li{padding:0;background:none;border:0;border-radius:0}
+.g-points .ico{color:var(--apricot)}
+.seal .core span{display:block;line-height:1.15;letter-spacing:.08em;margin-top:2px}
+
+/* footer logo */
+.f-logo img{width:240px}
+
+/* r8: rituals equal widths */
+.rituals.tl{column-gap:56px}
+.rituals.tl .ritual,.rituals.tl .ritual+.ritual{padding:32px 0 0;border-left:0;position:relative}
+.rituals.tl .ritual+.ritual::before{content:"";position:absolute;left:-28px;top:0;bottom:0;width:1px;background:var(--line)}
+.rituals.tl .r-body{flex:1 0 auto}
+@media (max-width:1000px){.rituals.tl .ritual,.rituals.tl .ritual+.ritual{padding:32px 0;border-bottom:1px solid var(--line)}.rituals.tl .ritual+.ritual::before{display:none}}
+/* r8: subscribe heading, two lines, no orphan */
+.h-two .l2{white-space:nowrap}
+.h-two{font-size:clamp(28px,3vw,46px)}
+@media (max-width:900px){.h-two{font-size:clamp(24px,6.6vw,46px)}}
+
+/* r2: on touch screens the quick-add card sits under the photo, so it never covers the pack */
+@media (hover:none){.r-media{aspect-ratio:auto}.r-media>img{height:auto;aspect-ratio:4/5}.r-prod{position:static;margin:12px 12px 0;box-shadow:none;border:1px solid var(--line)}}
+/* r3: group photo fills the bundle panel */
+.p2-img{display:block;position:relative;overflow:hidden;background:#f1d9d4}
+.p2-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+@media (max-width:900px){.p2-img{aspect-ratio:1600/1197;min-height:0}}
+/* r21: guarantee banner (Figma 5123:276) */
+.gban{position:relative;border-radius:32px;overflow:hidden;background:#efe6dc;isolation:isolate;aspect-ratio:2400/1148;display:flex;align-items:center}
+.gban>picture{position:absolute;inset:0;z-index:-1}
+.gban>picture>img{width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.gban::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(249,246,238,.94) 0%,rgba(249,246,238,.88) 34%,rgba(249,246,238,.6) 48%,rgba(249,246,238,.22) 60%,rgba(249,246,238,0) 70%)}
+.gban-copy,.gban-seal{z-index:1}
+.gban-copy{position:relative;width:min(44%,500px);margin-left:clamp(40px,6vw,88px);color:var(--plum-900)}
+.gban-copy .rating{margin-bottom:14px;color:var(--plum-900)}
+.gban-copy h2{margin:0 0 16px;color:var(--plum-900)}
+.gban-copy p{color:#4a3a40;font-size:18px;line-height:1.6;margin:0 0 28px;max-width:440px}
+.gban-seal{position:absolute;top:clamp(16px,3vw,36px);right:clamp(16px,3vw,36px);width:clamp(120px,13vw,168px);aspect-ratio:1;border-radius:50%;background:var(--plum-900);color:#fff;box-shadow:0 18px 40px -18px rgba(48,15,26,.6)}
+.gban-seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+.gban-seal .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.gban-seal b{display:block;font-size:clamp(34px,3.6vw,48px);line-height:.9;letter-spacing:-.03em}
+.gban-seal span{display:block;font-size:clamp(11px,1vw,14px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+@media (prefers-reduced-motion:reduce){.gban-seal svg{animation:none}}
+@media (max-width:1099px){.gban::before{display:none}.gban{aspect-ratio:auto;display:block;background:#f4ede6}.gban>picture{position:relative;display:block}.gban>picture>img{height:auto;aspect-ratio:1200/940;object-position:50% 50%}.gban-copy{width:auto;margin:0;padding:32px clamp(22px,5vw,48px) 40px}}
+.gban-copy .btn{white-space:nowrap}
+@media (max-width:600px){.gban-seal{width:92px;top:12px;right:12px}.gban-seal b{font-size:28px}.gban-seal span{font-size:10px;margin-top:2px}.gban>picture>img{object-position:50% 80%}}
+@media (max-width:420px){.gban-copy .btn{font-size:16px;padding-left:20px;padding-right:20px}}
+/* r22: micro-animations (skipped for reduced motion) */
+.rv-on .rv:not(.in){opacity:0}
+.rv-on .rv.in{animation:rvUp .7s cubic-bezier(.2,.7,.2,1) var(--rv-d,0ms) backwards}
+@keyframes rvUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.btn:active{transform:translateY(0) scale(.98)}
+.r-add svg{transition:transform .3s ease}
+.r-add:hover svg,.r-add:focus-visible svg{transform:rotate(90deg)}
+.count.bump{animation:bump .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol>
+<symbol id="i-badge-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-badge-percent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path d="m15 9-6 6" /> <path d="M9 9h.01" /> <path d="M15 15h.01" /></symbol>
+<symbol id="i-calendar-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5" /> <path d="M16 2v4" /> <path d="M8 2v4" /> <path d="M3 10h5" /> <path d="M17.5 17.5 16 16.3V14" /> <circle cx="16" cy="16" r="6" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <polyline points="12 6 12 12 16 14" /></symbol>
+<symbol id="i-dumbbell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6" /> <path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z" /> <path d="m21.5 21.5-1.4-1.4" /> <path d="M3.9 3.9 2.5 2.5" /> <path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z" /></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></symbol>
+<symbol id="i-flask-conical" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /> <path d="M8.5 2h7" /> <path d="M7 16h10" /></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1" /> <path d="M12 8v13" /> <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" /> <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" /></symbol>
+<symbol id="i-heart-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /> <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66" /> <path d="m18 15-2-2" /> <path d="m15 18-2-2" /></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /> <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></symbol>
+<symbol id="i-milk-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8" /> <path d="M9 2v1.343M15 2v2.789a4 4 0 0 0 .672 2.219l.656.984a4 4 0 0 1 .672 2.22v1.131M7.8 7.8l-.128.192A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3" /> <path d="M7 15a6.47 6.47 0 0 1 5 0 6.472 6.472 0 0 0 3.435.435" /> <line x1="2" x2="22" y1="2" y2="22" /></symbol>
+<symbol id="i-move-horizontal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 8 4 4-4 4" /> <path d="M2 12h20" /> <path d="m6 8-4 4 4 4" /></symbol>
+<symbol id="i-package-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 2 2 4-4" /> <path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14" /> <path d="m7.5 4.27 9 5.15" /> <polyline points="3.29 7 12 12 20.71 7" /> <line x1="12" x2="12" y1="22" y2="12" /></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="4" width="4" height="16" rx="1" /> <rect x="6" y="4" width="4" height="16" rx="1" /></symbol>
+<symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4" /> <path d="M3 11v-1a4 4 0 0 1 4-4h14" /> <path d="m7 22-4-4 4-4" /> <path d="M21 13v1a4 4 0 0 1-4 4H3" /></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="M7 21h10" /> <path d="M12 3v18" /> <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-shopping-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /> <path d="M3 6h18" /> <path d="M16 10a4 4 0 0 1-8 0" /></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></symbol>
+<symbol id="i-sunrise" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8" /> <path d="m4.93 10.93 1.41 1.41" /> <path d="M2 18h2" /> <path d="M20 18h2" /> <path d="m19.07 10.93-1.41 1.41" /> <path d="M22 22H2" /> <path d="m8 6 4-4 4 4" /> <path d="M16 18a4 4 0 0 0-8 0" /></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /> <path d="M15 18H9" /> <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /> <circle cx="17" cy="18" r="2" /> <circle cx="7" cy="18" r="2" /></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></symbol>
+</defs></svg>
+
+<div class="announce" role="region" aria-label="Store announcements">
+  <div class="container">
+    <span><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Free U.S. shipping on orders over $75</span>
+    <span><svg class="ico" aria-hidden="true"><use href="#i-shield-check"/></svg>Backed by the 60-Day Rebellion Guarantee</span>
+    <span><svg class="ico" aria-hidden="true"><use href="#i-badge-percent"/></svg>Save 15% when you subscribe</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container">
+    <a class="logo" href="#" aria-label="Rebellion Body home"><img src="img/logo-color.png" alt="" width="766" height="87"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <div class="dd" id="dd">
+        <button aria-expanded="false" aria-controls="dd-panel">Shop<svg class="ico" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+        <div class="dd-panel" id="dd-panel" hidden>
+          <ul>
+            <li><a href="#shop"><img src="img/pk-collagen.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">Daily Collagen+</a></li>
+            <li><a href="#shop"><img src="img/pk-protein.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">Grass-Fed Beef Protein</a></li>
+            <li><a href="#shop"><img src="img/pk-creatine.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">Creavitalis® Creatine</a></li>
+            <li><a href="#shop-all" class="btn btn-ghost btn-sm" style="margin:8px">Shop all products</a></li>
+          </ul>
+          <a class="dd-promo" href="#ritual" style="text-decoration:none">
+            <img src="img/trio-peach.webp" alt="" width="732" height="569" loading="lazy" decoding="async">
+            <b>The Rebellion Body Protocol</b>
+            <span style="font-size:15px;color:var(--muted)">Three targeted supplements. One simple daily routine.</span>
+          </a>
+        </div>
+      </div>
+      <a href="#ritual">The Protocol</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#coaching">Coaching</a>
+    </nav>
+    <div class="actions">
+      <a class="icon-btn acct" href="https://rebellionbody.com/account" aria-label="Account"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg></a>
+      <button class="icon-btn" id="cart-btn" aria-controls="cart" aria-expanded="false"><span class="sr-only">Cart, <span id="cart-sr">0 items</span></span><svg class="ico" aria-hidden="true"><use href="#i-shopping-bag"/></svg><span class="count" id="count" data-empty="true" aria-hidden="true">0</span></button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <a class="btn btn-primary" href="#ritual">Shop the Protocol</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero2 hero-morph" aria-labelledby="h-title">
+  <div class="container hm-inner">
+    <div class="h-copy">
+      <div class="rating"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><b>4.9 out of 5</b> from verified reviews</span></div>
+      <h1 id="h-title">For Women Who Are Far From Finished.</h1>
+      <p class="lead">Purposefully formulated supplements for women in their 40s and beyond, designed for your needs today and your future in mind.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#ritual">Get the Protocol, Save 15%<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn-ghost" href="#shop">Explore the Products</a>
+      </div>
+      <ul class="assure">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-shield-check"/></svg>60-day guarantee</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Free shipping over $75</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg>Cancel anytime</li>
+      </ul>
+    </div>
+    <figure class="morph" data-morph aria-label="Denise transforming from age 49 to age 56">
+      <img class="m-before" src="img/before.webp" alt="" width="526" height="790" fetchpriority="high">
+      <img class="m-after" src="img/after.webp" alt="" width="526" height="790">
+      <span class="m-age" aria-hidden="true">Age <b data-age>49</b></span>
+      <figcaption class="m-cap">
+        <div class="m-bar" aria-hidden="true"><i data-bar></i></div>
+        <div class="m-row"><span>Denise, 49 to 56</span><button type="button" class="m-toggle" data-morph-toggle aria-pressed="false" aria-label="Pause transformation animation"><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg></button></div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="press" aria-labelledby="press-label">
+  <div class="container">
+    <p class="press-label" id="press-label">As featured in</p>
+    <div class="marquee" id="press-mq">
+      <div class="marquee-track">
+        <ul>
+          <li><a href="https://www.newsweek.com/gen-x-fitness-coach-midlife-women-instagram-2062896" target="_blank" rel="noopener"><img src="logos/newsweek.svg" alt="Newsweek (opens in a new tab)" width="120" height="31" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://www.womenshealthmag.com/fitness/a44565707/strength-training-body-composition-transformation/" target="_blank" rel="noopener"><img src="logos/womens-health.svg" alt="Women’s Health (opens in a new tab)" width="127" height="26" loading="lazy" decoding="async"></a></li>
+          <li class="nyp"><a href="https://nypost.com/2023/07/28/im-52-and-aging-backward-secrets-how-i-changed-my-life/" target="_blank" rel="noopener"><img src="logos/nypost.webp" alt="New York Post (opens in a new tab)" width="162" height="22" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://ceoweekly.com/transforming-womens-fitness-denise-kirtleys-journey/" target="_blank" rel="noopener"><img src="logos/ceo-weekly.png" alt="CEO Weekly (opens in a new tab)" width="104" height="30" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://www.youtube.com/c/DailyBlastLIVE" target="_blank" rel="noopener"><img class="dbl" src="logos/dbl.png" alt="Daily Blast LIVE (opens in a new tab)" width="83" height="35" loading="lazy" decoding="async"></a></li>
+        </ul>
+        <ul aria-hidden="true">
+          <li><a href="https://www.newsweek.com/gen-x-fitness-coach-midlife-women-instagram-2062896" tabindex="-1"><img src="logos/newsweek.svg" alt="" width="120" height="31" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://www.womenshealthmag.com/fitness/a44565707/strength-training-body-composition-transformation/" tabindex="-1"><img src="logos/womens-health.svg" alt="" width="127" height="26" loading="lazy" decoding="async"></a></li>
+          <li class="nyp"><a href="https://nypost.com/2023/07/28/im-52-and-aging-backward-secrets-how-i-changed-my-life/" tabindex="-1"><img src="logos/nypost.webp" alt="" width="162" height="22" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://ceoweekly.com/transforming-womens-fitness-denise-kirtleys-journey/" tabindex="-1"><img src="logos/ceo-weekly.png" alt="" width="104" height="30" loading="lazy" decoding="async"></a></li>
+          <li><a href="https://www.youtube.com/c/DailyBlastLIVE" tabindex="-1"><img class="dbl" src="logos/dbl.png" alt="" width="83" height="35" loading="lazy" decoding="async"></a></li>
+        </ul>
+      </div>
+    </div>
+    <button class="pause" data-pause="press-mq" aria-pressed="false" aria-label="Pause logo animation"><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg></button>
+  </div>
+</section>
+
+<section class="section" id="shop" aria-labelledby="shop-title">
+  <div class="container">
+    <div class="head-split">
+      <div>
+        <h2 id="shop-title">Strength, Recovery and Beauty in Every Scoop</h2>
+        <p class="lead sub">Designed for women living intentionally after 40.</p>
+      </div>
+      <a class="btn btn-ghost btn-sm" href="#shop-all" id="shop-all">Shop all products</a>
+    </div>
+    <div class="products" id="products"></div>
+  </div>
+</section>
+
+<section class="section cream" id="ritual" aria-labelledby="ritual-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="ritual-title">Three Essential Supplements. <span class="nw">One Daily System.</span></h2>
+      <p class="lead">No guesswork. One scoop at each moment of your day, exactly how Denise takes them.</p>
+    </div>
+    <div class="rituals">
+      <article class="ritual">
+        <div class="r-media">
+          <img src="img/rit3-morning.webp" alt="Denise in her kitchen holding a pouch of Daily Collagen+" width="960" height="1200" loading="lazy" decoding="async">
+          <span class="when"><svg class="ico" aria-hidden="true"><use href="#i-sunrise"/></svg>Morning</span>
+          <div class="r-prod">
+            <img src="img/pk-collagen.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">
+            <div><b>Daily Collagen+</b><span>$45.90 with subscription</span></div>
+            <button class="r-add" data-add data-name="Daily Collagen+" data-price="45.90" data-meta="Subscribe &amp; save" data-img="img/pk-collagen.webp" aria-label="Add Daily Collagen+ to cart"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+        <div class="r-body">
+          <svg class="r-deco" aria-hidden="true"><use href="#i-sunrise"/></svg>
+          <h3>Start with Collagen+</h3>
+          <p>Stir one scoop into coffee or tea for skin, hair and joint support.</p>
+          <ul class="how"><li>1 scoop</li><li>Coffee or tea</li><li>5g VERISOL®</li></ul>
+        </div>
+      </article>
+      <article class="ritual">
+        <div class="r-media">
+          <img src="img/rit4-post.webp" alt="Denise and a friend in a kitchen with shakers and a pouch of Grass-Fed Beef Protein Isolate" width="960" height="1200" loading="lazy" decoding="async">
+          <span class="when"><svg class="ico" aria-hidden="true"><use href="#i-dumbbell"/></svg>Post-workout</span>
+          <div class="r-prod">
+            <img src="img/pk-protein.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">
+            <div><b>Beef Protein Isolate</b><span>$50.15 with subscription</span></div>
+            <button class="r-add" data-add data-name="Beef Protein Isolate" data-price="50.15" data-meta="Subscribe &amp; save" data-img="img/pk-protein.webp" aria-label="Add Beef Protein Isolate to cart"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+        <div class="r-body">
+          <svg class="r-deco" aria-hidden="true"><use href="#i-dumbbell"/></svg>
+          <h3>Refuel with Protein</h3>
+          <p>22g of complete, dairy-free protein for muscle maintenance and recovery.</p>
+          <ul class="how"><li>1 scoop</li><li>Shaker or smoothie</li><li>22g protein</li></ul>
+        </div>
+      </article>
+      <article class="ritual">
+        <div class="r-media">
+          <img src="img/rit4-any.webp" alt="A woman in leggings holding a pouch of Creatine" width="960" height="1200" loading="lazy" decoding="async">
+          <span class="when"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Any time</span>
+          <div class="r-prod">
+            <img src="img/pk-creatine.webp" alt="" width="1000" height="800" loading="lazy" decoding="async">
+            <div><b>Creavitalis® Creatine</b><span>$33.15 with subscription</span></div>
+            <button class="r-add" data-add data-name="Creavitalis® Creatine" data-price="33.15" data-meta="Subscribe &amp; save" data-img="img/pk-creatine.webp" aria-label="Add Creavitalis® Creatine to cart"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          </div>
+        </div>
+        <div class="r-body">
+          <svg class="r-deco" aria-hidden="true"><use href="#i-clock"/></svg>
+          <h3>Stay strong with Creatine</h3>
+          <p>5g of micronized creatine for strength, performance and focus.</p>
+          <ul class="how"><li>5g daily</li><li>Any drink</li><li>Unflavored</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="protocol2">
+      <div class="p2-img"><img src="img/group-bundle.webp" alt="Daily Collagen+, Grass-Fed Beef Protein Isolate and Creatine pouches standing on a stone block" width="1600" height="1197" loading="lazy" decoding="async"></div>
+      <div class="p2-copy">
+        <span class="bA-badge">Best value</span>
+        <h3>The Rebellion Body Protocol</h3>
+        <p class="p2-sub">All three essentials in one box, so your morning, post-workout and any-time routine is covered.</p>
+        <div class="p2-price"><span class="now"><span class="sr-only">Sale price </span>$129</span><s><span class="sr-only">Regular price </span>$152</s><span class="save">You save $23</span></div>
+        <ul class="bA-inc">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Daily Collagen+</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Grass-Fed Beef Protein Isolate</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Creavitalis® Pure Creatine</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-add data-name="The Rebellion Body Protocol" data-price="129" data-img="img/group-bundle.webp">Get the Protocol<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <p class="bA-fine">Free shipping, 60-day guarantee, cancel anytime</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="story" aria-labelledby="story-title">
+  <div class="container">
+    <div class="split">
+      <div class="pic">
+        <div class="compare" data-compare>
+          <img class="after" src="img/after.webp" alt="" width="526" height="790" loading="lazy" decoding="async">
+          <img class="before" src="img/before.webp" alt="" width="526" height="790" loading="lazy" decoding="async">
+          <span class="divider"></span><span class="knob"><svg class="ico" aria-hidden="true"><use href="#i-move-horizontal"/></svg></span>
+          <span class="drag-hint"><svg class="ico" aria-hidden="true"><use href="#i-move-horizontal"/></svg>Drag to compare</span>
+          <span class="tag tag-b">Age 49</span><span class="tag tag-a">Age 56</span>
+          <input type="range" min="0" max="100" value="78" aria-label="Compare Denise at age 49 and age 56">
+        </div>
+      </div>
+      <div class="copy">
+        <h2 id="story-title">Made by a Woman Who <span class="nw">Lived It.</span></h2>
+        <p class="lead">Just shy of 50, Denise woke up one day and no longer recognized herself. Weight gain, exhaustion and declining health metrics had taken a toll. Two years later she went from sedentary to competitive bodybuilder.</p>
+        <p class="lead">Through her coaching and app she has helped thousands of women build strength. These are the formulas she wanted and couldn’t find.</p>
+        <blockquote class="quote">“Our bodies are not broken as we age. We get to choose how we age.”</blockquote>
+        <div class="sig"><img src="img/denise-avatar.webp" alt="" width="160" height="160" loading="lazy" decoding="async"><div><b>Denise Kirtley</b><span>Founder &amp; strength coach</span></div></div>
+        <div><a class="btn btn-primary" href="#ritual">Shop What Denise Takes<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cream" aria-labelledby="q-title">
+  <div class="container">
+    <div class="split rev">
+      <div class="pic"><img src="img/quality.webp" alt="Denise in her kitchen holding a pouch of Rebellion Body protein" width="1200" height="1800" loading="lazy" decoding="async" style="object-position:50% 30%"></div>
+      <div class="copy">
+        <h2 id="q-title">We Don’t Just Make These Supplements. <span class="nw">We Take Them.</span></h2>
+        <ul class="feats">
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-flask-conical"/></svg></span><h3>Third-party tested</h3><p>Independently lab-tested for purity, potency and safety, so you know exactly what’s in every scoop.</p></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></span><h3>Clinically studied doses</h3><p>Branded ingredients at full research levels, including 5g VERISOL® collagen and 5g Creavitalis® creatine.</p></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg></span><h3>Zero fillers or gums</h3><p>Made without maltodextrin, artificial thickeners or bulking agents.</p></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-badge-check"/></svg></span><h3>Certified manufacturing</h3><p>Made in a cGMP-certified, FDA-registered facility in the USA.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cmp-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="cmp-title">Built for Her,<br> Not Borrowed From Him</h2>
+      <p class="lead">Most supplements are formulated for 25-year-old men.<br> Here’s what changes when they’re made for midlife women.</p>
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table, scrollable">
+      <table>
+        <caption class="sr-only">Rebellion Body compared with typical supplement brands</caption>
+        <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col" class="us">Rebellion Body</th><th scope="col">Typical brands</th></tr></thead>
+        <tbody id="cmp-rows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section cream" id="reviews" aria-labelledby="rev-title">
+  <div class="container">
+    <div class="rev-head">
+      <div>
+        <h2 id="rev-title">Loved and Trusted by Our Rebels</h2>
+        <div class="rev-sum"><b>4.9</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>average rating out of 5</span></div>
+      </div>
+      <div class="arrows">
+        <button class="arrow" data-rail="-1" aria-label="Previous reviews" aria-controls="rail"><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+        <button class="arrow" data-rail="1" aria-label="Next reviews" aria-controls="rail"><svg class="ico" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+      </div>
+    </div>
+    <ul class="rail" id="rail" tabindex="0" aria-label="Customer reviews, scroll horizontally"></ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sub-title">
+  <div class="container">
+    <div class="split">
+      <div class="pic"><img src="img/subscribe.webp" alt="Denise sitting on a gym floor next to a pouch of protein" width="1600" height="1067" loading="lazy" decoding="async" style="object-position:72% 50%"></div>
+      <div class="copy">
+        <h2 id="sub-title" class="h-two"><span class="nw">Subscribe and Save</span><br> <span class="l2">on Your Wellness Routine</span></h2>
+        <ul class="checks">
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-calendar-clock"/></svg></span><div><b>Convenience</b><span>Ships on your schedule so your routine stays on track.</span></div></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg></span><div><b>Flexibility</b><span>Change, skip, pause or cancel whenever you want. No fees.</span></div></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-badge-percent"/></svg></span><div><b>Savings</b><span>15% off every subscription order, plus free shipping over $75.</span></div></li>
+          <li><span class="fi"><svg class="ico" aria-hidden="true"><use href="#i-heart-handshake"/></svg></span><div><b>Made for women over 40</b><span>Support muscle, skin and joint health with daily consistency.</span></div></li>
+        </ul>
+        <div><a class="btn btn-primary" href="#shop">Subscribe &amp; Save 15%<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cream" id="coaching" aria-labelledby="coach-title">
+  <div class="container">
+    <div class="head">
+      <h2 id="coach-title">Supplements Fuel You.<br> Coaching Transforms You.</h2>
+      <p class="lead">Strength training, macros and mindset: the three pillars behind every Rebellion Body transformation.</p>
+    </div>
+    <div class="programs">
+      <article class="program">
+        <div class="ph app-bg"><img src="img/app-phones.webp" alt="Two phones showing the Rebellion Body Method app: a workout plan and a welcome video from Denise" width="877" height="925" loading="lazy" decoding="async"></div>
+        <div class="pb">
+          <span class="kick">Self-paced</span>
+          <h3>Rebellion Body Method App</h3>
+          <p>Strength programming, macro education and mindset in the palm of your hand.</p>
+          <ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Guided strength workouts</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Macro tracking education</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Train on your own schedule</li></ul>
+          <a class="btn btn-ghost btn-block" href="https://www.rebellionbodymethod.com/">Explore the App</a>
+        </div>
+      </article>
+      <article class="program feat dark">
+        <div class="ph"><img src="img/group.webp" alt="Four Rebellion Body women training together on gymnastic rings" width="1200" height="924" loading="lazy" decoding="async" style="object-position:50% 35%"></div>
+        <div class="pb">
+          <span class="kick">Most popular</span>
+          <h3>Group Coaching</h3>
+          <p>Custom macros, fitness programming and weekly mentorship calls with a like-minded community.</p>
+          <ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Personalized macros</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Weekly mentorship calls</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Community accountability</li></ul>
+          <a class="btn btn-grad btn-block" href="https://rebellionbody.com/pages/group-coaching">Join Group Coaching</a>
+        </div>
+      </article>
+      <article class="program">
+        <div class="ph"><img src="img/coach-1on1.webp" alt="Denise standing with another woman in a boxing gym" width="1000" height="1400" loading="lazy" decoding="async" style="object-position:50% 20%"></div>
+        <div class="pb">
+          <span class="kick">Fully personalized</span>
+          <h3>One-on-One Coaching</h3>
+          <p>Personalized macros and remote coaching with direct access to your coach for hands-on support.</p>
+          <ul><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>1:1 plan built for your body</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Direct coach access</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Full body transformation</li></ul>
+          <a class="btn btn-ghost btn-block" href="https://rebellionbody.com/pages/private-coaching">Apply for 1:1 Coaching</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="g-title" style="padding-bottom:0">
+  <div class="container">
+    <div class="gban">
+      <picture><source media="(max-width:1099px)" srcset="img/guarantee-scene-m.webp" width="1200" height="940"><img src="img/guarantee-scene.webp" alt="Daily Collagen+, Daily Creatine and Grass-Fed Beef Protein Isolate pouches on stone plinths in soft sunlight" width="2400" height="1148" loading="lazy" decoding="async"></picture>
+      <div class="gban-seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="gcirc" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text fill="#fff" font-size="13" font-weight="600" letter-spacing="2.6" font-family="Instrument Sans, sans-serif"><textPath href="#gcirc" textLength="500" lengthAdjust="spacing">THE REBELLION GUARANTEE • ZERO RISK • LOVE IT • </textPath></text></svg>
+        <div class="c"><div><b>60</b><span>Days</span></div></div>
+      </div>
+      <div class="gban-copy">
+        <div class="rating"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><b>350+</b> trusted customers</span></div>
+        <h2 id="g-title">60 Days to Decide</h2>
+        <p>Your body didn’t change overnight, and we won’t ask you to decide overnight. Use it daily for 60 days. Not for you? You get your money back.</p>
+        <a class="btn btn-primary" href="#ritual">Try the Protocol Risk-Free<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="faq">
+      <div class="faq-side">
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <p class="lead">Still unsure? <a href="https://rebellionbody.com/pages/contact" style="font-weight:600;text-underline-offset:4px">Contact our team</a> and we’ll help you choose.</p>
+      </div>
+      <div id="faq-list"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section cream" aria-labelledby="m-title">
+  <div class="container">
+    <div class="magnet dark">
+      <div class="mc">
+        <h2 id="m-title"><span class="nw">Not Ready to Buy?</span> Start With Your Macros.</h2>
+        <p>Get Denise’s free Macro Cheat Sheet, the same starting point her coaching clients use to fuel strength after 40.</p>
+        <a class="btn btn-grad" href="https://rebellionbodymethod.myflodesk.com/xf740h6po2">Get the Free Cheat Sheet<svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        <p class="small">Or try the <a href="https://rebellionbody.com/pages/macro-calculator">free macro calculator</a>.</p>
+      </div>
+      <div class="m-img"><img src="img/cheatsheet.webp" alt="Cover of the free guide: How to Track Macros, Your Macro Cheat Sheet, with Denise in her kitchen" width="1019" height="985" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section ig" aria-labelledby="ig-title">
+  <div class="container">
+    <div class="ig-head">
+      <h2 id="ig-title">Join Our Movement</h2>
+      <div class="right">
+        <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/fiftyfitnessjourney" target="_blank" rel="noopener">Follow @fiftyfitnessjourney<span class="sr-only"> on Instagram (opens in a new tab)</span></a>
+        <button class="pause" data-pause="ig-mq" aria-pressed="false" aria-label="Pause Instagram animation"><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" id="ig-mq"><div class="marquee-track" id="ig-track"></div></div>
+</section>
+
+</main>
+
+<footer class="footer dark">
+  <div class="container">
+    <div class="f-top">
+      <div>
+        <a class="f-logo" href="#" aria-label="Rebellion Body home"><img src="img/logo-white.png" alt="" width="766" height="87" loading="lazy" decoding="async"></a>
+        <p>We choose how we age. Supplements and coaching for women who are far from finished.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/fiftyfitnessjourney" aria-label="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100089120643588" aria-label="Facebook"><svg class="ico" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+        </div>
+      </div>
+      <nav aria-labelledby="f1"><h2 id="f1">Shop</h2><ul><li><a href="#shop-all">Shop all</a></li><li><a href="#shop">Daily Collagen+</a></li><li><a href="#shop">Beef Protein Isolate</a></li><li><a href="#shop">Creatine</a></li><li><a href="#ritual">The Protocol bundle</a></li></ul></nav>
+      <nav aria-labelledby="f2"><h2 id="f2">Help</h2><ul><li><a href="https://rebellionbody.com/pages/about-us">About us</a></li><li><a href="https://rebellionbody.com/pages/contact">Contact</a></li><li><a href="https://rebellionbody.com/policies/privacy-policy">Privacy policy</a></li><li><a href="https://rebellionbody.com/policies/refund-policy">Refund policy</a></li><li><a href="https://rebellionbody.com/policies/shipping-policy">Shipping policy</a></li></ul></nav>
+      <div>
+        <h2>Your daily dose of strength</h2>
+        <p>Strength tips, routines and early access to new products.</p>
+        <form class="news" id="news">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Your email" autocomplete="email" required>
+          <button class="btn btn-grad" type="submit">Sign up</button>
+        </form>
+        <div class="pay" aria-label="Accepted payment methods" role="img">
+          <img src="icons/pay-visa.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-mastercard.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-amex.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-discover.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-paypal.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-applepay.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-googlepay.svg" alt="" width="30" height="19" loading="lazy" decoding="async"><img src="icons/pay-shoppay.svg" alt="" width="30" height="19" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+    <div class="f-bot">
+      <p>*These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+      <p>© 2026 Rebellion Body, Design preview: prices are placeholders.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" role="region" aria-label="Quick buy" hidden>
+  <div><b>The Protocol</b>$129, save 15%</div>
+  <a class="btn btn-primary" href="#ritual">Get the Protocol</a>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<div class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+  <div class="dr-head"><h2 id="cart-title">Your Cart</h2><button class="icon-btn" id="cart-close" aria-label="Close cart"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="ship" aria-live="polite"><span id="ship-msg"></span><div class="bar" aria-hidden="true"><i id="ship-bar"></i></div></div>
+  <ul class="items" id="items"></ul>
+  <div class="dr-foot"><div class="total"><span>Subtotal</span><span id="total">$0.00</span></div><a class="btn btn-primary btn-block" href="https://rebellionbody.com/cart">Checkout</a><p>Secure checkout, 60-day guarantee, Free shipping over $75</p></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const money=n=>'$'+n.toFixed(2);
+const star='<svg><use href="#i-star"/></svg>'.repeat(5);
+const I=n=>`<svg class="ico" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+
+/* products */
+const products=[
+ {id:'collagen',name:'Daily Collagen+',badge:'Rebel favorite',price:54,pack:'img/pk-collagen.webp',pw:1000,ph:800,use:'img/use-collagen.webp',useAlt:'Daily Collagen+ next to an espresso machine',
+  desc:'Clinically studied VERISOL® for skin elasticity and connective tissue.',flavors:[['Vanilla','#d8b49e'],['Unflavored','#e3e1e4'],['Chocolate','#5a1a2c']]},
+ {id:'protein',name:'Grass-Fed Beef Protein Isolate',price:59,pack:'img/pk-protein.webp',pw:1000,ph:800,use:'img/use-protein.webp',useAlt:'Woman drinking a protein shake after training',
+  desc:'22g of complete, dairy-free protein. Gentler on digestion than whey.',flavors:[['Vanilla Bean','#d8b49e'],['Rich Cocoa','#5a1a2c']]},
+ {id:'creatine',name:'Creavitalis® Pure Creatine',badge:'Bestseller',bt:1,price:39,pack:'img/pk-creatine.webp',pw:1000,ph:800,use:'img/use-creatine.webp',useAlt:'Woman holding a pouch of creatine',
+  desc:'5g of micronized German creatine for strength and performance.',flavors:[['Unflavored','#e3e1e4']]}
+];
+$('#products').innerHTML=products.map(p=>{const sub=Math.round(p.price*85)/100;return `
+<article class="card" aria-labelledby="n-${p.id}">
+  <div class="media">${p.badge?`<span class="badge${p.bt?' t':''}">${p.badge}</span>`:''}
+    <img class="pack" src="${p.pack}" alt="${p.name} pouch" width="${p.pw}" height="${p.ph}" loading="lazy" decoding="async">
+    <img class="use" src="${p.use}" alt="${p.useAlt}" loading="lazy" decoding="async">
+  </div>
+  <div class="body">
+    <div class="rate"><span class="stars" aria-hidden="true">${star}</span><span>Rated 4.9 out of 5</span></div>
+    <h3 id="n-${p.id}">${p.name}</h3>
+    <div class="price"><span class="now"><span class="sr-only">Subscription price </span>${money(sub)}</span><s><span class="sr-only">Regular price </span>${money(p.price)}</s><span class="save">Save 15%</span></div>
+    <p class="desc">${p.desc}</p>
+    <fieldset class="flavor"><legend>Flavor: <b data-fl>${p.flavors[0][0]}</b></legend>
+      <div class="sw">${p.flavors.map((f,i)=>`<label><input type="radio" name="f-${p.id}" value="${f[0]}"${i?'':' checked'}><span style="background-color:${f[1]}"></span><span class="sr-only">${f[0]}</span></label>`).join('')}</div>
+    </fieldset>
+    <fieldset class="opts"><legend class="sr-only">Purchase option for ${p.name}</legend>
+      <label class="opt"><input type="radio" name="po-${p.id}" value="sub" checked><span>Subscribe &amp; save 15%<small>Ships monthly, cancel anytime</small></span><b>${money(sub)}</b></label>
+      <label class="opt"><input type="radio" name="po-${p.id}" value="once"><span>One-time purchase</span><b>${money(p.price)}</b></label>
+    </fieldset>
+    <button class="btn btn-primary btn-block" data-add data-name="${p.name}" data-price="${p.price}" data-img="${p.pack}">Add to Cart</button>
+  </div>
+</article>`}).join('');
+$$('.card').forEach(c=>$$('.sw input',c).forEach(i=>i.addEventListener('change',()=>$('[data-fl]',c).textContent=i.value)));
+
+/* comparison */
+const rows=['Formulated for women 40+','Clinically studied, full doses','Dairy-free, whey-free protein','No fillers, gums or maltodextrin','Third-party tested','60-day guarantee'];
+$('#cmp-rows').innerHTML=rows.map(r=>`<tr><th scope="row">${r}</th><td class="us"><span class="yes"><svg class="ico" role="img" aria-label="Yes"><use href="#i-check"/></svg></span></td><td><span class="no"><svg class="ico" role="img" aria-label="No"><use href="#i-x"/></svg></span></td></tr>`).join('');
+
+/* reviews (from the Figma file) */
+const reviews=[
+ ['Keisha G.','49','review-keisha','It tasted like a chocolatey treat, yet it was a healthy choice that’s good for my body!'],
+ ['Gabby E.','62','review-gabby','Super impressed with the taste and how well it mixed in my shaker. No clumps!'],
+ ['Leigh F.','47','review-leigh','The chocolate collagen is something I look forward to daily in my morning coffee! It’s also delicious in yogurt.'],
+ ['Karen C.','72','review-karen','My new obsession is Rebellion Body chocolate protein! I love mixing it into yogurt for the most delicious mousse!'],
+ ['Kelly G.','','review-kelly','Since I’m not a coffee drinker, I mix the chocolate collagen with hot water for a cozy hot chocolate fix. It genuinely tastes like the real deal.'],
+ ['Rachel D.','','review-rachel','Chocolate and vanilla are both fabulous! Amazing flavor and no clumping. Even delicious in rolled oats!']
+];
+$('#rail').innerHTML=reviews.map(r=>`<li><article class="review"><img src="img/${r[2]}.webp" alt="" loading="lazy" decoding="async"><div><span class="stars" role="img" aria-label="5 out of 5 stars">${star.replaceAll('<svg>','<svg aria-hidden="true">')}</span><blockquote>“${r[3]}”</blockquote><footer><b>${r[0]}${r[1]?`, ${r[1]}`:''}</b><span>${I('badge-check')}Verified buyer</span></footer></div></article></li>`).join('');
+const rail=$('#rail'), arrows=$$('[data-rail]');
+const step=()=>rail.firstElementChild.getBoundingClientRect().width+24;
+arrows.forEach(b=>b.addEventListener('click',()=>rail.scrollBy({left:step()*+b.dataset.rail,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})));
+const upArrows=()=>{arrows[0].disabled=rail.scrollLeft<4;arrows[1].disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4};
+rail.addEventListener('scroll',upArrows,{passive:true});upArrows();
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();rail.scrollBy({left:step()*(e.key==='ArrowRight'?1:-1)})}});
+
+/* faq */
+const faq=[
+ ['Can I take all three products on the same day?','Yes. They’re designed to work together: collagen in the morning, protein after training and creatine any time. That’s the full Rebellion Body Protocol.'],
+ ['Will this upset my stomach like other protein powders?','Our protein is grass-fed beef isolate: dairy-free and whey-free, with no gums or fillers, so it’s gentler for many women who struggle with whey.'],
+ ['Will creatine make me gain weight or look bulky?','No. Creatine supports strength, recovery and focus. Any early change on the scale is water inside the muscle, not fat.'],
+ ['Do I need to work out to benefit from these supplements?','You’ll get the most from them alongside strength training, but collagen and protein support your daily needs on rest days too.'],
+ ['How long before I notice results?','Consistency is everything. Benefits build over weeks, not days, which is why you get 60 days to try them.'],
+ ['Can I pause or cancel my subscription?','Anytime, from your account. Skip, pause, change flavors or cancel. No fees.']
+];
+$('#faq-list').innerHTML=faq.map(f=>`<details><summary>${f[0]}${I('plus')}</summary><div class="ans"><p>${f[1]}</p></div></details>`).join('');
+
+/* instagram marquee */
+const ig=['ig4','ig7','ig5','ig8','ig6','lifestyle-stretch'];
+const igAlts=['Denise smiling in workout gear','How I can help you','Don’t worry, I’m lifting for us','Denise crouching in workout gear','Denise mirror selfie at the gym','Woman stretching outdoors'];
+const igList=(hidden)=>`<ul${hidden?' aria-hidden="true"':''}>${ig.map((s,i)=>`<li><a href="https://www.instagram.com/fiftyfitnessjourney" target="_blank" rel="noopener"${hidden?' tabindex="-1"':''}><img src="img/${s}.jpg" alt="${hidden?'':'Instagram post: '+igAlts[i]}" loading="lazy" decoding="async"></a></li>`).join('')}</ul>`;
+$('#ig-track').innerHTML=igList(false)+igList(true);
+
+/* pause buttons */
+$$('[data-pause]').forEach(b=>b.addEventListener('click',()=>{const m=document.getElementById(b.dataset.pause);const p=m.classList.toggle('paused');b.setAttribute('aria-pressed',p);b.innerHTML=I(p?'play':'pause');b.setAttribute('aria-label',(p?'Play ':'Pause ')+(b.dataset.pause==='ig-mq'?'Instagram':'logo')+' animation')}));
+
+/* compare sliders */
+$$('[data-compare]').forEach(c=>{const r=$('input',c);const set=()=>c.style.setProperty('--pos',r.value+'%');r.addEventListener('input',set);set();
+  r.addEventListener('input',()=>{const h=$('.drag-hint',c);if(h)h.remove()},{once:true});});
+
+/* nav */
+const mb=$('#menu-btn'),nav=$('#nav');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')});
+const dd=$('#dd'),ddb=$('button',dd),ddp=$('#dd-panel');
+const setDD=o=>{ddp.hidden=!o;ddb.setAttribute('aria-expanded',o);dd.dataset.open=o};
+ddb.addEventListener('click',()=>setDD(ddp.hidden));
+document.addEventListener('click',e=>{if(!dd.contains(e.target))setDD(false)});
+dd.addEventListener('keydown',e=>{if(e.key==='Escape'){setDD(false);ddb.focus()}});
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>{setDD(false);nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+
+/* toast + newsletter */
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2400)};
+$('#news').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('Thanks! You’re on the list.')});
+
+/* cart */
+const cart=[],FREE=75,drawer=$('#cart'),bd=$('#backdrop'),cb=$('#cart-btn');let last;
+const open=()=>{last=document.activeElement;drawer.classList.add('open');bd.classList.add('open');cb.setAttribute('aria-expanded',true);document.body.style.overflow='hidden';setTimeout(()=>$('#cart-close').focus(),60)};
+const close=()=>{drawer.classList.remove('open');bd.classList.remove('open');cb.setAttribute('aria-expanded',false);document.body.style.overflow='';(last||cb).focus()};
+cb.addEventListener('click',open);$('#cart-close').addEventListener('click',close);bd.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(!drawer.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='Tab'){const f=$$('button,a[href]',drawer);if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===f.at(-1)){e.preventDefault();f[0].focus()}}});
+const render=()=>{const L=$('#items');L.innerHTML='';let t=0,n=0;
+  if(!cart.length)L.innerHTML='<li class="empty">Your cart is empty.</li>';
+  cart.forEach((it,i)=>{t+=it.price*it.qty;n+=it.qty;const li=document.createElement('li');
+    li.innerHTML=`<img src="${it.img}" alt=""><div><b>${it.name}</b><span>${it.meta}</span><div class="qty"><button aria-label="Decrease quantity of ${it.name}" data-d="-1">−</button><output aria-label="Quantity">${it.qty}</output><button aria-label="Increase quantity of ${it.name}" data-d="1">+</button></div></div><b>${money(it.price*it.qty)}</b>`;
+    $$('[data-d]',li).forEach(b=>b.addEventListener('click',()=>{it.qty+=+b.dataset.d;if(it.qty<1)cart.splice(i,1);render()}));L.appendChild(li)});
+  $('#total').textContent=money(t);const c=$('#count');c.textContent=n;c.dataset.empty=n===0;$('#cart-sr').textContent=n+(n===1?' item':' items');
+  const left=Math.max(0,FREE-t);$('#ship-msg').textContent=left?`You’re ${money(left)} away from free shipping`:'You’ve unlocked free U.S. shipping!';$('#ship-bar').style.width=Math.min(100,t/FREE*100)+'%'};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const card=b.closest('.card');let price=+b.dataset.price,meta=b.dataset.meta||'Bundle, subscription';
+  if(card){const sub=$('.opts input:checked',card).value==='sub';if(sub)price=Math.round(price*85)/100;meta=$('.sw input:checked',card).value+', '+(sub?'Subscribe & save':'One-time')}
+  const key=b.dataset.name+meta,f=cart.find(x=>x.key===key);f?f.qty++:cart.push({key,name:b.dataset.name,meta,price,img:b.dataset.img,qty:1});render();open()});
+render();
+
+
+
+/* hero morph: 49 -> 56 */
+(()=>{const m=document.querySelector('[data-morph]');if(!m)return;
+  const after=m.querySelector('.m-after'),before=m.querySelector('.m-before'),age=m.querySelector('[data-age]'),bar=m.querySelector('[data-bar]'),btn=m.querySelector('[data-morph-toggle]');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const D=7000;let t0=null,paused=reduce,acc=reduce?3600:0,last=0;
+  const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+  const draw=ms=>{const p=(ms%D)/D;let e;
+    if(p<.18)e=0;else if(p<.5)e=ease((p-.18)/.32);else if(p<.84)e=1;else e=1-ease((p-.84)/.16);
+    const b=Math.sin(Math.PI*e)*7;after.style.opacity=e;after.style.filter=`blur(${b*(1-e)}px)`;before.style.filter=`blur(${b*e}px)`;
+    before.style.transform=after.style.transform=`scale(${1+Math.sin(Math.PI*e)*.035})`;
+    age.textContent=Math.round(49+7*e);bar.style.width=(e*100)+'%'};
+  const loop=ts=>{if(!paused){acc+=ts-(last||ts)}last=ts;draw(acc);requestAnimationFrame(loop)};
+  draw(acc);requestAnimationFrame(loop);
+  const set=v=>{paused=v;btn.setAttribute('aria-pressed',v);btn.setAttribute('aria-label',(v?'Play':'Pause')+' transformation animation');btn.innerHTML=`<svg class="ico" aria-hidden="true"><use href="#i-${v?'play':'pause'}"/></svg>`};
+  set(paused);btn.addEventListener('click',()=>set(!paused));
+  new IntersectionObserver(([en])=>{if(!en.isIntersecting&&!paused){paused=true;m.dataset.auto=1}else if(en.isIntersecting&&m.dataset.auto){paused=false;delete m.dataset.auto}}).observe(m);
+})();
+/* design preview switcher */
+$$('[data-set]').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.set,v=b.dataset.val;
+  $$(`[data-group="${g}"]`).forEach(el=>el.hidden=el.dataset.v!==v);
+  $$(`[data-set="${g}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+/* sticky mobile cta */
+const st=$('#sticky');st.hidden=false;st.inert=true;let hOut=false,pIn=false;
+const up=()=>{const on=hOut&&!pIn;st.classList.toggle('show',on);st.inert=!on};
+const heroSeen=new Map();const hio=new IntersectionObserver(es=>{es.forEach(e=>heroSeen.set(e.target,e.isIntersecting));hOut=![...heroSeen.values()].some(Boolean);up()});$$('.hero2').forEach(x=>hio.observe(x));
+new IntersectionObserver(([e])=>{pIn=e.isIntersecting;up()}).observe($('#ritual'));
+}
+</script>
+<script>
+/* r22: scroll reveal + cart count bump */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+const R=[];document.querySelectorAll('.section .container > *, .bgsec .bg-copy').forEach(el=>{if(el.closest('.hero2'))return;const cs=getComputedStyle(el),k=[...el.children];
+if((cs.display==='grid'||cs.display==='flex')&&cs.flexDirection!=='column'&&k.length>=2&&k.length<=8){k.forEach((c,i)=>{c.style.setProperty('--rv-d',(i%4)*90+'ms');R.push(c)})}else R.push(el)});
+document.documentElement.classList.add('rv-on');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+R.forEach(el=>{el.classList.add('rv');io.observe(el)});
+let tk=0;const sweep=()=>{tk=0;const h=innerHeight;document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<h*.92){el.classList.add('in');io.unobserve(el)}})};addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(sweep)},{passive:true});addEventListener('hashchange',sweep);
+document.querySelectorAll('.count').forEach(c=>{let v=c.textContent;new MutationObserver(()=>{if(c.textContent!==v){v=c.textContent;c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}}).observe(c,{childList:true,characterData:true,subtree:true})});})();
+</script>
+</body>
+</html>
