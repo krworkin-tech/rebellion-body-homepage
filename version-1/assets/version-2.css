@@ -1,0 +1,27 @@
+/* Version 2: our changes on top of Andrej's direction B (package 48d5080). Linked after the theme's own CSS. */
+
+/* Guarantee section (Figma 5123:276): photo panel with the copy on the left and the round badge on the right.
+   Type, colours, button and radius are the theme's own tokens and classes. */
+.rb-g60 { position: relative; isolation: isolate; overflow: hidden; border-radius: calc(var(--radius-card) + 4px); background: var(--bg); color: var(--fg); }
+.rb-g60__photo img { width: 100%; aspect-ratio: 5 / 3; object-fit: cover; }
+.rb-g60__copy { --stack: 1rem; padding: 1.75rem 1.5rem 2rem; }
+.rb-g60__copy .rb-btn { margin-top: 1.75rem; }
+.rb-g60__seal { position: absolute; top: .75rem; right: .75rem; width: 5.25rem; height: 5.25rem; color: color-mix(in srgb, var(--c-terra) 40%, var(--c-ivory)); }
+.rb-g60__seal::before { background: var(--c-deep); box-shadow: none; }
+.rb-g60__seal text { font-size: 9.5px; letter-spacing: 0; }
+.rb-g60__num { position: relative; display: grid; justify-items: center; color: var(--c-ivory); font: var(--heading-weight) 1.45rem/1 var(--font-heading); }
+.rb-g60__num small { font: 600 .62rem/1.2 var(--font-label); }
+@media (max-width: 599px) { .rb-g60__copy .rb-btn { width: 100%; } }
+@media (min-width: 600px) {
+  .rb-g60__copy { padding: 2.25rem 2.5rem 2.5rem; }
+  .rb-g60__seal { top: 1.5rem; right: 1.5rem; width: 9.2rem; height: 9.2rem; }
+  .rb-g60__num { font-size: 2.6rem; }
+  .rb-g60__num small { font-size: 1rem; }
+}
+@media (min-width: 990px) {
+  .rb-g60 { display: grid; align-items: center; min-height: clamp(22.5rem, 36.4vw, 28.4rem); }
+  .rb-g60__photo { position: absolute; inset: 0; z-index: -1; }
+  .rb-g60__photo img { height: 100%; aspect-ratio: auto; }
+  .rb-g60__photo::after { content: ""; position: absolute; inset: -1px; background: linear-gradient(90deg, color-mix(in srgb, var(--c-terra) 8%, var(--c-cream)), transparent 61%); }
+  .rb-g60__copy { width: 43%; padding: 2.5rem 0 2.5rem 4rem; }
+}
