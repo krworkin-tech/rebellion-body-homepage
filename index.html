@@ -5,73 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>Rebellion Body | Homepage versions</title>
-<meta name="description" content="Homepage versions for Rebellion Body.">
+<meta name="description" content="Homepage versions for the Rebellion Body website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
-<!-- logo, .h2 and .btn come from the first cream version's CSS, kept in start/ -->
-<link rel="stylesheet" href="start/landing.css">
-<link rel="stylesheet" href="start/lp-interact.css">
-<link rel="stylesheet" href="start/landing-lab.css?v=20261216o">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Manrope:wght@400;600&display=swap">
 <style>
-  body.pick{min-height:100dvh;display:flex;flex-direction:column;background:var(--cream)}
-  .pick__hd{padding:24px 0}
-  .pick__main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:48px 0 96px}
-  .pick__title{color:var(--mauve-plum);letter-spacing:-.84px}
-  .pick__sub{max-width:640px;margin-top:8px;font-family:var(--manrope);font-size:20px;line-height:1.3;color:var(--mauve-plum)}
-  .pick__cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
-  .pick__card{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:40px;border-radius:16px;background:var(--ivory);box-shadow:0 24px 48px -32px rgba(48,15,26,.35);transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
-  .pick__card:hover{transform:translateY(-4px);box-shadow:0 32px 56px -32px rgba(48,15,26,.45)}
-  .pick__name{font-family:var(--inter);font-weight:500;font-size:24px;line-height:1.2;letter-spacing:-.24px;color:var(--mauve-plum)}
-  .pick__desc{font-family:var(--manrope);font-size:18px;line-height:1.5;color:var(--mauve-plum)}
-  .pick__desc{margin-bottom:16px}
-  .pick__card .btn{margin-top:auto}
-  /* hovering anywhere on the card shows the button's own hover state */
-  html .pick__card:hover .btn{gap:8px;background:var(--mauve-plum-hover);box-shadow:0 10px 20px -10px rgba(114,60,78,.55)}
-  html .pick__card:hover .btn::after{width:20px;opacity:1}
-  .pick__ft{padding:24px 0;font-family:var(--manrope);font-size:16px;line-height:1.5;color:var(--mauve-plum)}
-  @media (max-width:1099px){.pick__cards{grid-template-columns:minmax(0,1fr)}}
-  @media (max-width:767px){
-    .pick .wrap{max-width:calc(100% - 32px)}
-    .pick__hd{padding:16px 0}
-    .pick__hd .logo{justify-content:center}
-    .pick__main{padding:48px 0}
-    .pick__head{text-align:center}
-    .pick__title{font-size:32px;letter-spacing:-.64px}
-    .pick__cards{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:32px}
-    .pick__card{padding:32px 24px}
-    .pick__card .btn{width:100%}
-    .pick__ft{text-align:center}
+  /* Same structure as the studio's other pickers (inflektion.codeart.mk, Power Plate), in Rebellion colours:
+     cream page, Dark plum cards, terra cota / apricot tags. Headings Inter, text Manrope. */
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; background: #F8F5EB; color: #300F1A; font: 400 18px/26px Manrope, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  header { padding: 24px 48px; }
+  header img { display: block; width: 210px; height: auto; }
+  main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 48px; width: 100%; max-width: 1200px; margin: 0 auto; padding: 48px; }
+  h1, h2 { font-family: Inter, system-ui, sans-serif; }
+  h1 { margin: 0; font-size: 56px; line-height: 60px; font-weight: 600; letter-spacing: -0.03em; }
+  p { margin: 0; }
+  .lede { margin-top: 16px; max-width: 560px; color: #723C4E; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  a.card { display: flex; flex-direction: column; gap: 16px; padding: 40px; border-radius: 24px; background: #300F1A; color: #FCFCFC; text-decoration: none; box-shadow: 0 20px 25px rgb(48 15 26 / 0.08); transition: transform .2s ease, box-shadow .2s ease; }
+  a.card:hover { transform: translateY(-4px); box-shadow: 0 28px 40px rgb(48 15 26 / 0.14); }
+  a.card:focus-visible { outline: 3px solid #CF8359; outline-offset: 4px; }
+  .tag { align-self: flex-start; padding: 6px 14px; border-radius: 999px; background: rgb(207 131 89 / 0.22); color: #E9C5AE; font-size: 16px; line-height: 22px; font-weight: 600; }
+  h2 { margin: 0; font-size: 36px; line-height: 42px; font-weight: 600; letter-spacing: -0.02em; }
+  .desc { color: color-mix(in srgb, #FCFCFC 72%, #300F1A); }
+  .go { margin-top: auto; padding-top: 16px; font-weight: 600; }
+  .go span { display: inline-block; transition: transform .2s ease; }
+  a.card:hover .go span { transform: translateX(3px); }
+  footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 24px 48px; font-size: 16px; color: #723C4E; }
+  /* "Crafted by codeart" credit, as on inflektion.codeart.mk: "Crafted by" is live text in the footer's style;
+     the wordmark is the codeart letter SVGs, scaled together by --k and sat on the text baseline. */
+  .credit { --k: 1.3; position: relative; display: inline-flex; align-items: baseline; gap: 6px; min-height: 24px; padding-block: 6px; color: #723C4E; text-decoration: none; border-radius: 4px; transition: color .15s ease; }
+  /* Hover: the text darkens and one 1px line runs under the whole credit, 4px below the baseline */
+  .credit::after { content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 1px; background: currentColor; opacity: 0; transition: opacity .15s ease; }
+  .credit:hover { color: #300F1A; }
+  .credit:hover::after { opacity: 1; }
+  .credit:focus-visible { outline: 3px solid #CF8359; outline-offset: 4px; }
+  .credit img { display: block; max-width: none; height: calc(11.968px * var(--k)); }
+  .credit__logo { display: flex; gap: calc(1.396px * var(--k)); align-items: flex-start; }
+  .credit__logo > span { display: flex; gap: calc(0.997px * var(--k)); align-items: flex-start; }
+  .credit .l-c, .credit .l-e { width: calc(8.976px * var(--k)); } .credit .l-o { width: calc(9.574px * var(--k)); } .credit .l-d { width: calc(9.584px * var(--k)); }
+  .credit .l-a { width: calc(8.178px * var(--k)); } .credit .l-r { width: calc(5.984px * var(--k)); } .credit .l-t { width: calc(4.388px * var(--k)); }
+  @media (prefers-reduced-motion: reduce) { a.card, .go span, .credit, .credit::after { transition: none; } a.card:hover { transform: none; } }
+  @media (max-width: 1080px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) {
+    header, footer { padding: 16px; text-align: center; }
+    footer { flex-direction: column; }
+    header img { margin: 0 auto; width: 180px; }
+    main { padding: 32px 16px 48px; gap: 32px; text-align: center; }
+    h1 { font-size: 36px; line-height: 40px; }
+    .lede { margin: 12px auto 0; font-size: 16px; }
+    .cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    a.card { padding: 28px 24px; text-align: left; }
+    h2 { font-size: 28px; line-height: 34px; }
   }
 </style>
 </head>
-<body class="pick">
-<header class="pick__hd">
-  <div class="wrap"><span class="logo" role="img" aria-label="Rebellion Body"><span class="logo__icon" aria-hidden="true"></span><span class="logo__word" aria-hidden="true">Rebellion Body</span></span></div>
-</header>
-<main class="wrap pick__main">
-  <div class="pick__head">
-    <h1 class="h2 pick__title">Homepage <b>Versions</b></h1>
-    <p class="pick__sub">Three homepage concepts for Rebellion Body. Open each one to explore it on desktop and mobile.</p>
+<body>
+<header><img src="assets/rebellion-logo.png" width="420" height="48" alt="Rebellion Body"></header>
+<main>
+  <div>
+    <h1>Homepage versions</h1>
+    <p class="lede">Concept homepages for the Rebellion Body website. Open each one to explore it on desktop and mobile.</p>
   </div>
-  <div class="pick__cards">
-    <a class="pick__card" href="version-1/">
-      <h2 class="pick__name">Version 1</h2>
-      <p class="pick__desc">The Daily System: the protocol explained by time of day, with Denise in a deep plum hero, a press bar, flavour pickers on the product cards, quality and coaching results.</p>
-      <span class="btn">Open Version 1</span>
+  <div class="cards">
+    <a class="card" href="version-1/">
+      <span class="tag">Version 1</span>
+      <h2>The Daily System</h2>
+      <p class="desc">The protocol explained by time of day, with Denise in a deep plum hero, a press bar, flavour pickers on the product cards, quality and coaching results.</p>
+      <span class="go">Open Version 1 <span aria-hidden="true">→</span></span>
     </a>
-    <a class="pick__card" href="version-2/">
-      <h2 class="pick__name">Version 2</h2>
-      <p class="pick__desc">A light studio photo hero with Denise at 49 beside Denise today, then the shop, the daily ritual, a comparison table, reviews and the 60-day guarantee.</p>
-      <span class="btn">Open Version 2</span>
+    <a class="card" href="version-2/">
+      <span class="tag">Version 2</span>
+      <h2>Final Direction</h2>
+      <p class="desc">A light studio photo hero with Denise at 49 beside Denise today, then the shop, the daily ritual, a comparison table, reviews and the 60-day guarantee.</p>
+      <span class="go">Open Version 2 <span aria-hidden="true">→</span></span>
     </a>
-    <a class="pick__card" href="version-3/">
-      <h2 class="pick__name">Version 3</h2>
-      <p class="pick__desc">Opens with a before-and-after slider of Denise at 49 and 56, with a progress card. Coaching comes before the guarantee and the FAQ.</p>
-      <span class="btn">Open Version 3</span>
+    <a class="card" href="version-3/">
+      <span class="tag">Version 3</span>
+      <h2>CRO Redesign</h2>
+      <p class="desc">Opens with a before-and-after slider of Denise at 49 and 56, with a progress card. Coaching comes before the guarantee and the FAQ.</p>
+      <span class="go">Open Version 3 <span aria-hidden="true">→</span></span>
     </a>
   </div>
 </main>
-<footer class="wrap pick__ft">Rebellion Body homepage concepts · For review</footer>
+<footer>
+  <p>Rebellion Body homepage concepts, for review</p>
+  <a class="credit" href="https://codeart.mk">
+    <span class="credit__by">Crafted by</span>
+    <span class="credit__logo" role="img" aria-label="Codeart"><span><img class="l-c" src="assets/codeart/c.svg" alt=""><img class="l-o" src="assets/codeart/o.svg" alt=""><img class="l-d" src="assets/codeart/d.svg" alt=""><img class="l-e" src="assets/codeart/e.svg" alt=""><img class="l-a" src="assets/codeart/a.svg" alt=""></span><span><img class="l-r" src="assets/codeart/r.svg" alt=""><img class="l-t" src="assets/codeart/t.svg" alt=""></span></span>
+  </a>
+</footer>
 </body>
 </html>
