@@ -1026,7 +1026,8 @@ h1,h2,h3,blockquote,.quote{text-wrap:balance}
 /* r20: group photo behind Subscribe and Save */
 .bgsec>picture{position:absolute;inset:0;z-index:-2}
 .bgsec>picture>img{width:100%;height:100%;object-fit:cover;object-position:100% 60%}
-@media (min-width:1280px){.bgsec:not(.right)::before{background:linear-gradient(90deg,rgba(48,15,26,.96) 0%,rgba(48,15,26,.92) 36%,rgba(48,15,26,.7) 46%,rgba(48,15,26,.28) 56%,rgba(48,15,26,0) 66%)}}
+/* r22: softer fade (smoothstep 28%..72%, no hard bends) so it eases into the photo */
+@media (min-width:1280px){.bgsec:not(.right)::before{background:linear-gradient(90deg,rgba(48,15,26,.96) 0%,rgba(48,15,26,0.95) 28%,rgba(48,15,26,0.928) 32%,rgba(48,15,26,0.867) 36%,rgba(48,15,26,0.777) 40%,rgba(48,15,26,0.665) 44%,rgba(48,15,26,0.54) 48%,rgba(48,15,26,0.41) 52%,rgba(48,15,26,0.285) 56%,rgba(48,15,26,0.173) 60%,rgba(48,15,26,0.083) 64%,rgba(48,15,26,0.022) 68%,rgba(48,15,26,0) 72%)}}
 @media (max-width:1279px){.bgsec{display:block;min-height:0}.bgsec::before{display:none}.bgsec>picture{position:relative;inset:auto;display:block;z-index:0}.bgsec>picture>img{height:auto;aspect-ratio:16/9;object-position:50% 55%}.bgsec .bg-copy{padding:48px 0 64px;max-width:640px}}
 @media (max-width:900px){.bgsec>picture>img{aspect-ratio:4/3;object-position:50% 50%}.bgsec .bg-copy{padding:40px 0 56px;max-width:none}}
 /* r21: guarantee banner (Figma 5123:276) */
@@ -1388,7 +1389,7 @@ h1,h2,h3,blockquote,.quote{text-wrap:balance}
   </div>
 </section>
 <section class="bgsec" aria-labelledby="sub-title-bg">
-  <picture><source media="(max-width:1279px)" srcset="img/bg-group.webp" width="1200" height="898"><img src="img/bg-group-wide.webp" alt="" width="3000" height="1320" loading="lazy" decoding="async"></picture>
+  <picture><source media="(max-width:1279px)" srcset="img/bg-group.webp" width="1200" height="898"><img src="img/bg-group-wide.webp?v=2" alt="" width="3000" height="1320" loading="lazy" decoding="async"></picture>
   <div class="container">
     <div class="bg-copy">
       <h2 id="sub-title-bg" class="h-two"><span class="nw">Subscribe and Save</span><br> <span class="l2">on Your Wellness Routine</span></h2>
