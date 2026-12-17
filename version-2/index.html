@@ -776,6 +776,8 @@ h1,h2,h3,blockquote,.quote{text-wrap:balance}
 .q-side .quality li{min-height:0}
 @media (max-width:900px){.q-wrap{grid-template-columns:1fr}.q-pic{min-height:0;aspect-ratio:4/5}}
 @media (max-width:560px){.q-side .quality{grid-template-columns:1fr}}
+/* r23: quality section, text on the left and Denise's photo on the right from 901px (Kris, 17 Dec); stacked layouts keep the photo on top */
+@media (min-width:901px){.q-wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.q-pic{order:2}}
 
 /* coaching overlay cards (v3 layout, no italics) */
 .ocards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
